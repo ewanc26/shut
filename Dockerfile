@@ -1,4 +1,7 @@
 FROM node:24-slim
+# The git commit the image was built from, so a running container can be checked against main.
+ARG REVISION=unknown
+LABEL org.opencontainers.image.revision=$REVISION
 WORKDIR /app
 ENV COREPACK_ENABLE_DOWNLOAD_PROMPT=0
 RUN corepack enable
