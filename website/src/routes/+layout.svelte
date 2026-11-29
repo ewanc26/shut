@@ -31,8 +31,9 @@
 <header class="wrap flex flex-wrap items-baseline justify-between gap-4 py-5">
 	<a href="/" class="font-(family-name:--font-sign) text-3xl font-extrabold no-underline">shut</a>
 	<nav aria-label="Main" class="flex gap-5">
-		<a href="#hidden">What’s hidden</a>
-		<a href="#subscribe">Subscribe</a>
+		<a href="/#hidden">What’s hidden</a>
+		<a href="/#subscribe">Subscribe</a>
+		<a href="/terms">Terms</a>
 		<a href={REPO_URL}>Source</a>
 	</nav>
 </header>
@@ -75,6 +76,9 @@
 				Support the work on <a href="https://ko-fi.com/ewancroft">Ko-fi</a>,
 				<a href="https://github.com/sponsors/ewanc26">GitHub Sponsors</a> or
 				<a href="https://liberapay.com/ewanc26/">Liberapay</a>.
+			</p>
+			<p class="mt-3">
+				<a href="/terms">Terms and moderation</a>, including how to report a wrong label.
 			</p>
 			<p class="mt-3 text-base">
 				An independent project, not affiliated with or endorsed by Bluesky Social PBC.

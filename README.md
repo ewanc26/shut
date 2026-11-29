@@ -100,7 +100,7 @@ To run your own, you need a **new Bluesky account** for the labeller and a publi
 - If a label cannot be saved the process exits, so run it under something that restarts it.
 - Editing a labelled post to remove the language, or deleting it, withdraws the label.
 - To withdraw a wrong label by hand, send a negation as the labeller account through `tools.ozone.moderation.emitEvent`, for example from [Ozone-compatible tooling](https://skyware.js.org/docs/labeler). A later matching edit labels the record again.
-- In-app reports and appeals are not accepted. Put a contact route in the account's bio.
+- In-app reports and appeals are not accepted. Reports go to GitHub issues, as the [terms and moderation page](https://shut.croft.click/terms) says. Put a contact route in the account's bio too.
 
 ## Backfill
 
