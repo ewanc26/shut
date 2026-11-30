@@ -104,12 +104,14 @@ To run your own, you need a **new Bluesky account** for the labeller and a publi
 
 ## Backfill
 
-`pnpm backfill` reads Bluesky's post archive through [Jetstream v2](https://bsky.network/docs/jetstream-replay) and queues the posts that would earn `incel-language`. **It labels and publishes nothing**, and there is not yet a tool that publishes the queue. The queue is for the incel language label only: backfilled posts are not meant to get the influenced label, `incel-language-strict`.
+`pnpm backfill` reads Bluesky's post archive through [Jetstream v2](https://bsky.network/docs/jetstream-replay) and queues the posts that would earn `incel-language`. **It labels and publishes nothing**, and `pnpm publish-backfill --publish` labels them. Backfilled posts get only `incel-language`, never the influenced label `incel-language-strict`.
 
 1. Create a token at <https://bsky.network/account> and set it as `JETSTREAM_API_KEY` in `.env`. Downloads are metered against it.
 2. Try it for a few minutes with `pnpm backfill --minutes 5`. It reports events, posts, matches, bytes downloaded and speed.
 
 The queue is `backfill.db` in the data directory, holding post addresses, versions and account IDs, never text. Deleted posts and accounts, and posts edited so they no longer match, are removed as the archive reports them. Stop it with Ctrl-C and run it again to carry on.
+
+To label the queue, stop the labeller first, since both write to `labels.db`. Run `pnpm publish-backfill` for a dry run that fetches each post from the public AppView and counts what would be labelled, and nothing is written. Then run `pnpm publish-backfill --publish`. Each post is re-checked on its current text, labelled if it still matches, and removed from the queue as it is handled, so an interrupted run carries on. Use `--limit <n>` to try a few first.
 
 The download is read in memory and not kept. As a safeguard, the scan stops once the queue and `labels.db` together reach 10 GiB; change that with `BACKFILL_MAX_GIB`.
 

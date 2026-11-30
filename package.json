@@ -30,6 +30,7 @@
 		"monitor": "pnpm --filter shut-labeller monitor",
 		"setup-account": "pnpm --filter shut-labeller setup-account",
 		"activate": "pnpm --filter shut-labeller activate",
+		"publish-backfill": "pnpm --filter shut-labeller publish-backfill",
 		"learn": "pnpm --filter shut-labeller learn"
 	},
 	"devDependencies": {

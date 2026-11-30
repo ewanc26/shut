@@ -21,12 +21,13 @@
 		"activate": "tsx --env-file-if-exists=../.env src/cli/activate.ts",
 		"learn": "tsx src/cli/learn.ts",
 		"backfill": "tsx --env-file-if-exists=../.env src/cli/backfill.ts",
+		"publish-backfill": "tsx --env-file-if-exists=../.env src/cli/publish_backfill.ts",
 		"monitor": "tsx --env-file-if-exists=../.env src/cli/monitor.ts"
 	},
 	"dependencies": {
 		"@atcute/cbor": "1.0.7",
 		"@atproto/crypto": "^0.5.8",
-		"@atproto/lex": "0.3.15",
+		"@atproto/lex": "0.6.1",
 		"@bsky/jetstream": "1.0.0",
 		"@opencode/sdk": "2.4.1",
 		"@skyware/jetstream": "^0.2.5",
