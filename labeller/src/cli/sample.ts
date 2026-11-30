@@ -4,6 +4,7 @@ import { Jetstream } from '@skyware/jetstream';
 import { detect } from '../detect/match.js';
 import { postText } from '../detect/record.js';
 import { POST } from '../label/reconcile.js';
+import { describeStreamError } from '../stream/error_message.js';
 
 const [seconds = 60, rewind = 0] = process.argv
 	.slice(2)
@@ -29,7 +30,7 @@ jetstream.onCreate(POST, ({ commit }) => {
 		`${verdict.matched ? '' : '(influenced only) '}[${[...strong, ...weak, ...template].join(', ')}] ${JSON.stringify(segments.join(' | ').slice(0, 300))}`
 	);
 });
-jetstream.on('error', (error) => console.error('Jetstream error:', error?.message ?? error));
+jetstream.on('error', (error) => console.error('Jetstream error:', describeStreamError(error)));
 jetstream.start();
 
 setTimeout(() => {
