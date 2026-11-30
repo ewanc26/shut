@@ -25,7 +25,7 @@
 		"monitor": "tsx --env-file-if-exists=../.env src/cli/monitor.ts"
 	},
 	"dependencies": {
-		"@atcute/cbor": "1.0.7",
+		"@atcute/cbor": "2.3.8",
 		"@atproto/crypto": "^0.5.8",
 		"@atproto/lex": "0.6.1",
 		"@bsky/jetstream": "1.0.0",
