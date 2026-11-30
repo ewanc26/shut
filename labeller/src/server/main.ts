@@ -15,6 +15,7 @@ import { INTERVAL_MS, profileLookup } from '../profile/lookup.js';
 import { pauseReason } from '../schedule/advice.js';
 import { gate } from '../schedule/gate.js';
 import { loadCursor, saveCursor } from '../stream/cursor.js';
+import { describeStreamError } from '../stream/error_message.js';
 import { readConfig, type Config } from './config.js';
 
 /** Replayed after a restart. Reprocessing is harmless, gaps are not. */
@@ -189,7 +190,7 @@ function follow(source: Jetstream) {
 	});
 	source.on('open', () => console.log('Connected to Jetstream'));
 	source.on('close', () => console.warn('Jetstream connection closed'));
-	source.on('error', (error) => console.error('Jetstream error:', error?.message ?? error));
+	source.on('error', (error) => console.error('Jetstream error:', describeStreamError(error)));
 }
 
 const save = () => {
