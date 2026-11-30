@@ -1,0 +1,34 @@
+name: Publish labels
+
+# Writes the label definitions to the labeller account. Runs only when started by hand,
+# because it changes a public account. Equivalent to `pnpm declare --publish` on a machine.
+
+on:
+  workflow_dispatch:
+    inputs:
+      two_factor_code:
+        description: Emailed 2FA code, if Bluesky asks for one (leave empty otherwise)
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: label-publish
+    env:
+      LABELER_DID: ${{ secrets.LABELER_DID }}
+      LABELER_PASSWORD: ${{ secrets.LABELER_PASSWORD }}
+      LABELER_2FA_CODE: ${{ inputs.two_factor_code }}
+      PDS_URL: https://bsky.social
+    steps:
+      - uses: actions/checkout@v7
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm declare --publish
