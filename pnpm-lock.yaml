@@ -186,17 +186,17 @@ importers:
         specifier: 2.3.8
         version: 2.3.8(@atcute/cid@2.5.0)
       '@atproto/crypto':
-        specifier: ^0.5.8
-        version: 0.5.8
+        specifier: ^0.5.9
+        version: 0.5.9
       '@atproto/lex':
-        specifier: 0.6.1
-        version: 0.6.1
+        specifier: 0.8.0
+        version: 0.8.0
       '@bsky/jetstream':
         specifier: 1.0.0
-        version: 1.0.0(@atproto/lex@0.6.1)
+        version: 1.0.0(@atproto/lex@0.8.0)
       '@opencode/sdk':
-        specifier: 2.4.1
-        version: 2.4.1(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10))(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(typescript@6.0.3)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(web-tree-sitter@0.25.10)(ws@8.23.0)
+        specifier: 2.4.3
+        version: 2.4.3(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10))(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(typescript@6.0.3)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(web-tree-sitter@0.25.10)(ws@8.23.0)
       '@skyware/jetstream':
         specifier: ^0.2.5
         version: 0.2.5
@@ -349,24 +349,24 @@ packages:
   '@atcute/varint@1.0.4':
     resolution: {integrity: sha512-0nGBaRyJLoxVvCHTSLGwPZKs64PPi/0lDA4viF3I5zxsRmVPsXaE92J8VQj3KoZfk0+Z+liXklG1Onw7G9S4oQ==}
 
-  '@atproto-labs/did-resolver@0.3.14':
-    resolution: {integrity: sha512-Yp9/87LEPguiVtx9SJYO8uZTJmTCT+FBJya8laxezAT+4ChRCRAxgWF9Es28UAigwoJ/SO08kHa2Ynj5D0BLww==}
+  '@atproto-labs/did-resolver@0.4.0':
+    resolution: {integrity: sha512-/fOkgshumV95mb41qGpNTnWXJZop9hvSnXIA3PNThYYB2zryvMGgA09ZYVrh2Jl/pTQtZShnwjo02g3EdPOXdA==}
     engines: {node: '>=22'}
 
-  '@atproto-labs/fetch-node@0.4.6':
-    resolution: {integrity: sha512-LD9UGCQ5pVLjANZRuWD+oPWWCkqhPQhdnQaZEZ6KwlrqBb98VK2jxhf3NcwlZOnvBdu/tnMV1ZUEvKnKPxUr5A==}
+  '@atproto-labs/fetch-node@0.5.0':
+    resolution: {integrity: sha512-ONcfpatw21g36tE9xjh7tPlF8sTu7nsevojEPSXGzDlFzM5oRRV12O7pdJDtnLvPaXiO1xxYt8A7h7oWvmtuLQ==}
     engines: {node: '>=22'}
 
-  '@atproto-labs/fetch@0.4.3':
-    resolution: {integrity: sha512-Da747rqMhHOSbwEBUfpyCpg3kKwhPZNGLNTFBVc/JQ+KTsDmUy64quRwFqXEy+pd8xoaQ0fodaLDHGbD/LNK7Q==}
+  '@atproto-labs/fetch@0.5.0':
+    resolution: {integrity: sha512-/Fn+UdZlepm4fFzE0IYznkydxTuOMEJBQZtcHQBRwA3eB6u93RdShIvjC1CpK2UMt1R/H4W2aI9jOlRYmyuSyg==}
     engines: {node: '>=22'}
 
-  '@atproto-labs/handle-resolver-node@0.2.18':
-    resolution: {integrity: sha512-QoXHyrIa5oEZRRMYMAwXmKyNr2nvGj4Hw+GRsUk62IWz5at/+K1qWRjC8+A+iGQqFQ8aZgqjkAVhEoiUkBoe0A==}
+  '@atproto-labs/handle-resolver-node@0.2.20':
+    resolution: {integrity: sha512-DSuT0ckDIex6Hu4kW9sXIN/6MG77Tivd7VYli0RarjAKk5Nkp4cHle+h9dekRtkGlbYR/7nNLQjSl/nJVpovjQ==}
     engines: {node: '>=22'}
 
-  '@atproto-labs/handle-resolver@0.4.11':
-    resolution: {integrity: sha512-K9ogJhLHAewBPAe0pkNTBDKSP+CieilXjvL/iD3+MAIGEp29yVinXMSfiybAoPVT6rBqfukslv3N2apFz0NIGw==}
+  '@atproto-labs/handle-resolver@0.4.12':
+    resolution: {integrity: sha512-T0GRnq5CGPuE1XtFFWbZfdP/sfB8hgcKlBVI/9K9z5pFm/9M6S/EhmGwZqI9wwSAOqXIQBBuHN+XQY+iCplJHQ==}
     engines: {node: '>=22'}
 
   '@atproto-labs/pipe@0.2.5':
@@ -381,24 +381,24 @@ packages:
     resolution: {integrity: sha512-ecARZs4rBFY5OEr2XnsXBEx3IOgd9VGAdjiG0TUWgV6gIBIXbLm8QvMfn345yIZs99DY2q+Jbj0al/Bzuw3yBg==}
     engines: {node: '>=22'}
 
-  '@atproto/common-web@0.5.19':
-    resolution: {integrity: sha512-m1pu10fXCRnhqG0E7P5QT6IYkKNJ5K6oH6pjZC/iLhLR1z/nbE6UwIN5qDa24HOJTHMN/JjEbEbppVO3wK56hw==}
+  '@atproto/car@0.1.0':
+    resolution: {integrity: sha512-1Tawhrhp07+R+m9UTGCnGb1DAJ+pVHubH9BMXjokCzDxffmciaQ7jTne3qSIKc4owBciYFu61xzNG6pUeha9xw==}
     engines: {node: '>=22'}
 
-  '@atproto/common@0.8.12':
-    resolution: {integrity: sha512-fB91o0FSCYW17rKtBM8Xk03txLDJqthEMhUzF1vjeNnr2QXlrVxgVOjMWYwppjeaECvTB6dRRKf/xLDBdKLtlg==}
+  '@atproto/common-web@0.5.21':
+    resolution: {integrity: sha512-UGzcv/xPvvCF2skE+Hg4He9hr2cC3nhpVoZBP3EJmprg0yfd9caIkxmNiVsKnACYPwggF8ycROlaBO8UCQuGUQ==}
     engines: {node: '>=22'}
 
-  '@atproto/crypto@0.5.8':
-    resolution: {integrity: sha512-OZseCSPwiRlfEMZIIKPzukTkNbnweG2kSNvhUJxisvWOYJHGKjQDtLIbETdNXiB77jITxe1CZdVRaZaydxMS9A==}
+  '@atproto/crypto@0.5.9':
+    resolution: {integrity: sha512-R4ETpsqdMyumtNGM74YsYnGMeV6P1l+GyCOPw+WjZZmEMW+jKFerUpuN27xv6FHkZai+bJ+3+BDhKQCpO6r6PQ==}
     engines: {node: '>=22'}
 
-  '@atproto/did@0.5.6':
-    resolution: {integrity: sha512-8bLfOnaoWBmg9S8naqzk5mG8zYAXfSKT4odB5OHcCAd1o7p6RFb0Rk9WGobEgboKtxP2CIeul6mzI5PUT4v6Gg==}
+  '@atproto/did@0.5.7':
+    resolution: {integrity: sha512-guqMl4uhhKOiw7qVdmqzg9bGr3Fh/Sp62TIpAgEr8RaNRDW3Zlca+KdOezBLDcZRuF5esbJpHs8ZRBpJ25Kd9Q==}
     engines: {node: '>=22'}
 
-  '@atproto/lex-builder@0.1.22':
-    resolution: {integrity: sha512-fxn5u6EZGs7tpd87+aiJ2MopQYH03jKf/8LiuwCaQZ4DtnjyA81zApMkvqTPXo+R6L60UI9bfvu0rkEQixV6Lg==}
+  '@atproto/lex-builder@0.1.24':
+    resolution: {integrity: sha512-CozEFviGTLeHMUT2edJ1tvLPbl5Fr8VVuxutYzvqgB9qZTauPOCQAKmj4Cg5K/CyBEv7W55mKpmljAl4g3evsg==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -406,54 +406,58 @@ packages:
     resolution: {integrity: sha512-gcsGIMLJNh9Wxc3h8NxeBvVsFUWpXiGAmwZ6otOqgakdmH8XyUkpVhvdaFRFFIktOeHn95RTYvK29B4FuFg62g==}
     engines: {node: '>=22'}
 
-  '@atproto/lex-client@0.6.1':
-    resolution: {integrity: sha512-8SRym9wxlWpzuDqN50EjYmouH5cByMkxtnilyfWc9PJEhU7jjMm5r1G41TJ2zfmRHhY5QSY3zP+BqMwFirNk5w==}
+  '@atproto/lex-client@0.7.2':
+    resolution: {integrity: sha512-cbbf6hcbB/FTyj0+0Ik6rAjEZNhUAW5FM27wi5cHSRjFqiaa6JFDjJjH1qBo/Fc0NFOYYQABItWatfbqm/fICw==}
     engines: {node: '>=22'}
 
   '@atproto/lex-data@0.1.11':
     resolution: {integrity: sha512-m4fZaj9tGcGlRdsP9fLr8+UCutv8ahClYNGkrS+29ZGcen9E4336wggUyzq/XTOKo69Qa2FRVG79pareXh7mFQ==}
     engines: {node: '>=22'}
 
-  '@atproto/lex-document@0.1.18':
-    resolution: {integrity: sha512-gTkacmRJwQbh8PqCxLrOf3OfYpl2+36TH9mSjllFCxeVe43IOFIS9JJAmkx5rNVojENxwiUiyFcjxtK1MEjg9g==}
+  '@atproto/lex-document@0.2.0':
+    resolution: {integrity: sha512-6amAXnpxWC7v0PE7rbb8wu1T/6IS0tCjOpfA6BXdbco0+2SQ/kPbOeoG2xhJzSr/vpJUqqmp3zn/gM2y3reZAA==}
     engines: {node: '>=22'}
 
-  '@atproto/lex-installer@0.2.11':
-    resolution: {integrity: sha512-6Mdee785aW59Dev3bZ0QbSSYG0zHnrSsdQ5O6R2bQdncN7FhVZf1SyoZgfUdcM+eoLQwFU8z/734Hhihh0dCnw==}
-    engines: {node: '>=22'}
-    hasBin: true
-
-  '@atproto/lex-json@0.1.10':
-    resolution: {integrity: sha512-U2AAUDhMyti0CC5FOil/XvYdNfF2decPn/L/K2ezfC3fM/rWsXMR11cpV04eM1efwzcQM7ZG/E5SxZO7wVLAQA==}
-    engines: {node: '>=22'}
-
-  '@atproto/lex-resolver@0.4.8':
-    resolution: {integrity: sha512-A1UjFWkPH5PMe2FZSnehDXQD/b8dE7/jUz2djYbCX6gUGhKAzt1af6RZ8aaM6BFyOAafpsR6uEaS7JJNpzp5Ow==}
-    engines: {node: '>=22'}
-
-  '@atproto/lex-rpc@0.2.1':
-    resolution: {integrity: sha512-KhgysgTw240GDvpFYdQN2eUBB/vqO044yH2tsarncNGS5IM/aOpSNlDu24Ka/TjNEF+JVX7Ln84NWPK7vruFkA==}
-    engines: {node: '>=22'}
-
-  '@atproto/lex-schema@0.3.1':
-    resolution: {integrity: sha512-/ZESLZxjTUk9t4bcK/gfVijPxC5SiORVyRqBB++WAENXbNRR9PJ0KOcAIepPSOYp4Mb1C8Q8YwxEf2x8gfI3NQ==}
-    engines: {node: '>=22'}
-
-  '@atproto/lex@0.6.1':
-    resolution: {integrity: sha512-SiyeAA/jCk2wXp01lG5FzGYeFSPQPzW3lu+y/MIT5ExzQlnuAzJHa6RX3TWH9LGAkd1rxVqm0JIW6rXUXVi6Tg==}
+  '@atproto/lex-installer@0.2.16':
+    resolution: {integrity: sha512-LVEMzLMEa/kANwB/VBZaNnl2cx+H3ylSg1B1VuqE4upEQ26CI9axxySnfwGPMF9lCZyuoUMJjmacmJE/80fNCQ==}
     engines: {node: '>=22'}
     hasBin: true
 
-  '@atproto/repo@0.11.7':
-    resolution: {integrity: sha512-GVWqyJdNKCQq1sI38I7RvDNHdzzrCjiJPRkKMDVc66rjpHThAkc4HfepYovWY+J2nC7YtkBUfd108xIn48Rl0w==}
+  '@atproto/lex-json@0.1.11':
+    resolution: {integrity: sha512-ZsU6qtE0eM5P+gzdZseHwRjOAXIt8K5Q+5Q+clMo6y0VV72ieTUK5WcffNFkj6+NUJIBKGy3QmlbnI6eu4xBZA==}
     engines: {node: '>=22'}
 
-  '@atproto/syntax@0.7.9':
-    resolution: {integrity: sha512-jC4JsFc2MdDS69+AuLdJo2dyI1K4UJiCn5ys77Ml8jxG6YdvcIO86jJW4gmNNALP9+VROBGE5MtbyJlUNm/LHQ==}
+  '@atproto/lex-resolver@0.4.13':
+    resolution: {integrity: sha512-Vw879et8D4DxBZP6rgpWIcXSBjukxnjfYyUCvvHNtMrMbCDzwN0DeaIeM/nDWeyXRT/obV4Fa8ffjyzgI6YjNA==}
+    engines: {node: '>=22'}
+
+  '@atproto/lex-rpc@0.3.2':
+    resolution: {integrity: sha512-PxqGvzQ+ZrXgvWTowURBeBe0Cvurch+RTmCCYalmYA5smDeBCApnhwy6YMulgXCzfoRmlb+UR5RBcbU8iyTIZQ==}
+    engines: {node: '>=22'}
+
+  '@atproto/lex-schema@0.4.0':
+    resolution: {integrity: sha512-4ZGNUCqrA87zHPtojqdNTA+WjjkVrzUTPD+UXBXPBbl3vjoxGo5OUnEQdEgXviFucwhul6GdPIRFUhMieXdtNw==}
+    engines: {node: '>=22'}
+
+  '@atproto/lex@0.8.0':
+    resolution: {integrity: sha512-FBKljXV83REaQk/j7HJhPvux3wEk7XAMuzMvdeAF4TS43AL/zWaNyyCYTGa7Su1fytbx3RjH8j2ibLGdPbcDXQ==}
+    engines: {node: '>=22'}
+    hasBin: true
+
+  '@atproto/repo@0.12.0':
+    resolution: {integrity: sha512-0gJL3iIIKlsz4pKUE8B/Y+lYLsGnxpNNYzHaHSnoWkeMr+cwyYH5bh19PvHPFwKJHERQtn4gk3zv+qNkqR35gQ==}
+    engines: {node: '>=22'}
+
+  '@atproto/syntax@0.8.0':
+    resolution: {integrity: sha512-CSpz8dMBY3dRiIPHtsrT6252dfn4AAHFynqhQqQoqKwht++ZD7PbGgrwfbxB5TgkkfeTz0IEOLmNh/gEgkSWDA==}
     engines: {node: '>=22'}
 
   '@atproto/ws-client@0.2.2':
     resolution: {integrity: sha512-Gs7kDmJ6t6xcJ+hq3+xMCw/+3mKfaWTv5/lFwe8FaAfubCdkHgWNXnRswEYhe8tnFVJcrpuHzVF4pdf7Tm1bxg==}
+    engines: {node: '>=22'}
+
+  '@atproto/ws-client@0.2.4':
+    resolution: {integrity: sha512-ObWzQyY9gKGL7hbVbl1fuhOMRvqxpQ+OyVe0oYUcUjMUtBpQ+sDObQtvak5mURxpvd3mY75aq79D5o1xMUq/eA==}
     engines: {node: '>=22'}
 
   '@aws-crypto/crc32@5.2.0':
@@ -1156,11 +1160,11 @@ packages:
     resolution: {integrity: sha512-pZoVnL+8nK4DQG3owF5UQ/LcIjg7m2Ue1oeEUEhLsNt9RHtEFxiASNSPopOdsRfjRimJ/e6zjQ0k3iYE6N1hZQ==}
     engines: {node: '>= 20.3.0'}
 
-  '@opencode/ai@2.4.1':
-    resolution: {integrity: sha512-XcVddFFpTNsMDo3Z8WnStZ+a8kJD6IcB/kT+ZHd+UBsXOkf9r2zf+Qrh4kIZt0VdC3Df+l9hKtv57cRexIftSg==}
+  '@opencode/ai@2.4.3':
+    resolution: {integrity: sha512-HFN2RzEK/fmTVLEkqMdBMgjeqKE8V1CdBdPciqFtQSS+x0TA/Z608NpYq3UEGEiTxyzkEmp2Ts77XuUWzCmYdA==}
 
-  '@opencode/client@2.4.1':
-    resolution: {integrity: sha512-VKMsNqK8p8EplzwhS3rKBtnBR08Xiz76r6yJ/eZ/7hNF5CTdvWVEjVKZB6dTp5CJ/fyGJBaVPtSPiBaNmhWU+g==}
+  '@opencode/client@2.4.3':
+    resolution: {integrity: sha512-R3hec2CO9EyRbOZM4xvbCetp2lmbCb7+I3AgmjSqOeKBF7xj7pRL3lTamEHwiyMGdk2vFzzily3SgsOVk8sghg==}
     peerDependencies:
       effect: 4.1.0
       solid-js: '>=1.9.0'
@@ -1170,24 +1174,24 @@ packages:
       solid-js:
         optional: true
 
-  '@opencode/codemode@2.4.1':
-    resolution: {integrity: sha512-WCcDOISgAjYY8nooOswY24EtX8Sa0pYQJ286FkqAMXBTX43tpvrXmOUdHLdVWdzlFfAAM9rx9ZxPnToPNyJbBA==}
+  '@opencode/codemode@2.4.3':
+    resolution: {integrity: sha512-qHn2i6c/AH0Cf5cpyC8dy/1R/MG2HoMol63nrRFi5HmRZFLf7CtSAuX2xGoVUA4dmVjJ3lQNkIVek0DV3q+l8A==}
 
-  '@opencode/core@2.4.1':
-    resolution: {integrity: sha512-S+AJ0uCYZe8ZMcqp58g8g8VVW7HasVpKqFtDtw0Kxp5wq6uXFX3vY5ZXJcTVSkI7lTdsDEV6jhM0W0FueSF4mg==}
+  '@opencode/core@2.4.3':
+    resolution: {integrity: sha512-NZjPHvF2LjCWa7ZWehCAVzYBeQTLfGmbbzS2xvry2Eusl8oXagFHj7sE+Kz2Km3NacfxjdZULEtLrT4toHtrvQ==}
     peerDependencies:
       '@anthropic-ai/claude-agent-sdk': 0.3.301
     peerDependenciesMeta:
       '@anthropic-ai/claude-agent-sdk':
         optional: true
 
-  '@opencode/plugin-browser@2.4.1':
-    resolution: {integrity: sha512-YabzZDhgJsGk00afsQEUMAmOtlvIqRHC3sAeJlNz/pd0yWlXv6s/vU6In2QuAnAQlGpG5Db6w0ddZXp4dVe4Rg==}
+  '@opencode/plugin-browser@2.4.3':
+    resolution: {integrity: sha512-9Bm13esLiAt1onBCX5AdAcBzPeFOEavZtvXZA8pn9pJ0vB3oj0++ZLftQHjrMyXElhY7crL4eiBrH0RvG6rP9w==}
 
-  '@opencode/plugin@2.4.1':
-    resolution: {integrity: sha512-yfBFf8Gp7Q1lLdEU+75bcZ+q5/nEzqqTcZQuc68gtjDC3e9h5TIgqbqjVGXJDQH5vTimHalpk98hnCuY7Ez3OQ==}
+  '@opencode/plugin@2.4.3':
+    resolution: {integrity: sha512-d8NrtkvIb1HYB+UyM5D9KjKxfD8DivkquCCx5e/wVsihDl1FefGiI6N9xvwQdJiqza5l8W59iCSq0k4Aq3bPzQ==}
     peerDependencies:
-      '@opencode/theme': 2.4.1
+      '@opencode/theme': 2.4.3
       '@opentui/core': '>=0.8.0'
       '@opentui/solid': '>=0.8.0'
       electron: '*'
@@ -1210,8 +1214,8 @@ packages:
       vite-plugin-solid:
         optional: true
 
-  '@opencode/protocol@2.4.1':
-    resolution: {integrity: sha512-RYG7ZTmKMVQZifntclOzSFr+WoukftY6h46niMS1k1YJHa8PqqLPlZuXYVv3dcjWexyOTKnMrOLdNP1Fx/nifQ==}
+  '@opencode/protocol@2.4.3':
+    resolution: {integrity: sha512-SBWqrDzC2su/ZdkpbAMokME9vy58RcEVqe98bra0F8q+OaGGmzBGpFMvldFmW+76fiV2n7vsRYQA4gqlb+JeQg==}
 
   '@opencode/pty-darwin-arm64@0.6.0':
     resolution: {integrity: sha512-KDDVvVVcJJlb5vqtzqs/os1DxNwviKV1iwfjODww9y6qAl/Dx/IFZnqlDjp7sTwrAmX2HnJgqIqhwSii+QFRIw==}
@@ -1261,20 +1265,20 @@ packages:
     resolution: {integrity: sha512-H4sID90Vuj0AxRN+WFILS65xUZCrltFfRQF7kL8VG6DGyg7bUsNE9LZHgvoWecTWxSZ4HT5ZFd/wUx2eCLTL6w==}
     hasBin: true
 
-  '@opencode/schema@2.4.1':
-    resolution: {integrity: sha512-lYkxvxAEbsJEf56o3P8C5ukTThhFRYqJuSGqsGr6QV9mmRxDyhI36ExuuMirXKoa3vmZOeU9tEm8U6Mp5rSnvw==}
+  '@opencode/schema@2.4.3':
+    resolution: {integrity: sha512-+LJ+ARX5cmbqNfATqtyj14Bzhh/+o7qfwv/t0/23QBj8L3mj4Mg3HPq/JFUdWfzMkBZdH7nRepl8BbXUtYtUlg==}
 
-  '@opencode/sdk@2.4.1':
-    resolution: {integrity: sha512-it9T9QbWsktt6NkQ+goTsBnSy2OpntgQG7A0rBvrylI+e07zU2kj3fvXCewIhgppwXr0ij4HcDRsHtu5+CXpKw==}
+  '@opencode/sdk@2.4.3':
+    resolution: {integrity: sha512-bCuCxJdZSRqrt5zxDAByx6BJbegpp59fejsEiAYF3npSS8hj8x+MX9R8J9G9oav036aLgf4ls0IMB9zx7kZo7w==}
 
-  '@opencode/server@2.4.1':
-    resolution: {integrity: sha512-b8Te8mwNZ+x8YINp/RqouyWGoM+FWaRS1GGbOBTKsAwrc3oS2kVxvDJpEW60a7fHzEObQ/Garnf4M7MYzgH5iQ==}
+  '@opencode/server@2.4.3':
+    resolution: {integrity: sha512-9cAiJDODXEYqHhMSTXGYiD7Z0QAgPjVp5o/Ax8VbCloq1OTKjaAW19xfiCRiIeEACfZ5BUAwckzCiEOfSNtxfQ==}
 
-  '@opencode/simulation@2.4.1':
-    resolution: {integrity: sha512-F+EfNFVLFIiZ7QPMSXXumAKsR+ne+OQDSxboDmDNmiWf61DBQ8k+TOSJAirsW0+mfaOav+/DTY4a2O/ldZ6big==}
+  '@opencode/simulation@2.4.3':
+    resolution: {integrity: sha512-G/JhliZN+ao+XISyeH879t11svG5QsqEt0bxmVBNeMK/Mecd7V//+swCpXXwfcKhKWfOSboK98tWvzMUw+rTtw==}
 
-  '@opencode/util@2.4.1':
-    resolution: {integrity: sha512-g3cPLcQNx1ZgiqA6T0ukvOKfxmtSXuqTED62AnJFJENtRut76VWv8Dm4vaapBtY44+0ci+xBQ9xcTKpkePmdkQ==}
+  '@opencode/util@2.4.3':
+    resolution: {integrity: sha512-8RvfsaEuK9fN8960CF3keENgnLB9mK4OrZYpUmL8KpLPBOuX8c7CetKZQNZf16Ubw6JVef6U4b0ANW6z0kj48w==}
 
   '@opentelemetry/api-logs@0.219.0':
     resolution: {integrity: sha512-FFx7YnaYJlIjqWW/AG/yAZ0L/NEY724PipXXXQLdtZPbLwBGbUMTGL1i/esI56TWfTUXxhLfpgrnWJCG8aUJyg==}
@@ -1350,50 +1354,50 @@ packages:
     resolution: {integrity: sha512-aOP45mbcOKbQVvFWfQmgoOPT8R2iwbbbgl83k4CujGV9BrJhFr3qG55MFpwFs4YLabpuW3HhzUY9eQxPlDqaZw==}
     engines: {node: '>=14'}
 
-  '@opentui/core-darwin-arm64@0.9.4':
-    resolution: {integrity: sha512-hwQBFr+YSjQ7jxfsLj7AVa1het5veMLfRPFmH1z6eLNlvukdfFA7R4Jl1lHFm3ip5RZRGTanFQDaShOw2l0DMw==}
+  '@opentui/core-darwin-arm64@0.9.9':
+    resolution: {integrity: sha512-KmDAKo9GnvJ8HNw8C9YSUdeA8jO1xjp7YxObPhhfdxfpWCwHOrM2W91pmgW14p52vOdvhCBMZvgX/1mHFAXYbQ==}
     cpu: [arm64]
     os: [darwin]
 
-  '@opentui/core-darwin-x64@0.9.4':
-    resolution: {integrity: sha512-aBZAjQovTrP/EIsWJb/WXHFzz5Oh+MdOpojNCb567eBVtIRY3W6e/60qwZVgovu7wZcdYbtKYPkuS7+Hh+OGdA==}
+  '@opentui/core-darwin-x64@0.9.9':
+    resolution: {integrity: sha512-3fz8z5kZwawz/PvewzDVDkyVYMrLqIDA/Eat1jwVkzFrqCVqh903P7Qr6Wpf/Ahg5La/qqqZMxRRYjc40qEW+A==}
     cpu: [x64]
     os: [darwin]
 
-  '@opentui/core-linux-arm64-musl@0.9.4':
-    resolution: {integrity: sha512-qUOnjER4CY0I4GJc9X0KyNYaxtgUSf/yy+3NwdvOZODbvLMeGyBDQ3209K2iuyfc8c1WU93J5cIXqJj+k18hIw==}
+  '@opentui/core-linux-arm64-musl@0.9.9':
+    resolution: {integrity: sha512-FdbKKXfXk6Y5z46wojVNnHyPuEns8Dn7/ONhYTgBi0Z/dBVc/aRWRYzXHIn7x3ZBLpA0fNU01wTAW3SxgOmBmQ==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@opentui/core-linux-arm64@0.9.4':
-    resolution: {integrity: sha512-/igVllJGl12d9TXI4I8AZ4NFA1wGLwm8If6r+wtnd2Yq3LrZsuEf6MZ836XTnQJHJKNR2QY5TwkLSQg/Qslx5w==}
+  '@opentui/core-linux-arm64@0.9.9':
+    resolution: {integrity: sha512-nHLjJH04gqsE2WW6P0yNuzlxddeBYTwDpyDfscico9YBtOj21stfpEf7G5PIGhfeMCSmsY3D1B52ebrISq0YgA==}
     cpu: [arm64]
     os: [linux]
 
-  '@opentui/core-linux-x64-musl@0.9.4':
-    resolution: {integrity: sha512-0xjtikRbFJlV33zvtiMhvL90ZlugFV0YWrx07GFoRvUdADxVtB9YSQFjfkdsavZLbc3snd86Qsus6BBAcHg0MA==}
+  '@opentui/core-linux-x64-musl@0.9.9':
+    resolution: {integrity: sha512-LvFHYVK/oWTsjaMj7UknAWMmRlhfpo85vW+RALHd2Y/t0PnRCHlEr2uRWPAlrymqIxU4tqei6BIodQLozc0HLg==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@opentui/core-linux-x64@0.9.4':
-    resolution: {integrity: sha512-6jKg9AkJ1g3d4n1I8Ug09PouzWBD+FZWhmMEduiULiA0lbYjZL22Y07nfMOSzx/Ehqt/GcY5q8m0V/rK/QWlcQ==}
+  '@opentui/core-linux-x64@0.9.9':
+    resolution: {integrity: sha512-7W0ffV5ci202+6IkY3oh5Y67QWj/CjVJY0LkSaGu56/rLtRWL6RIl0/V9S5NSu2EcwqAyTp8C+EIhBdOoDwhCA==}
     cpu: [x64]
     os: [linux]
 
-  '@opentui/core-win32-arm64@0.9.4':
-    resolution: {integrity: sha512-rLXIEoQBh9tUzTwf79TSRbpC94wtIyUOwRp2CykcgB8m57wM73I9fGKsWEip4scyUkybOH97XvGD/mWZF9ftzA==}
+  '@opentui/core-win32-arm64@0.9.9':
+    resolution: {integrity: sha512-EiLfLFuNV4z1iXzx0fCDKGuweME4qkQOZgtLQmKak7IXicng02w3hbgkeWZrtPvuuZWB3WkqnNa0j6OD7UbpJQ==}
     cpu: [arm64]
     os: [win32]
 
-  '@opentui/core-win32-x64@0.9.4':
-    resolution: {integrity: sha512-pZVlwwJZ3VqOjN/fmVFwaLA1H8JNOvuW27DoXzOIBDxoMi+l1UsL6rHGsLRDSPssQ3pjSn/jFCWo+xD/EtcbAA==}
+  '@opentui/core-win32-x64@0.9.9':
+    resolution: {integrity: sha512-WhLVmvPr5V+K0LN7ss0Ss0LxgYHyM0SKAaOtWP9oJSt4LnyFnRd3Hy6OQh67dANlCmr/sSkRN8OqQ0thmWuFyA==}
     cpu: [x64]
     os: [win32]
 
-  '@opentui/core@0.9.4':
-    resolution: {integrity: sha512-jV8ZAkI87juANCq6XD6UDMp3/WzNpfxloejmdwfCA9UaxBghVkqzoS8RyEYnXDUaS9u+DTCYy1RQMXc1UVibjQ==}
+  '@opentui/core@0.9.9':
+    resolution: {integrity: sha512-Dq4pFkTvM6QkQw8lcplnRF1JFbW5vSSYmymUA/nIVKOoqSUV/cxV3ns3KkOGwzR/JpeGxGrzc4wXEuY5RYrTzQ==}
     engines: {bun: '>=1.3.14', node: '>=26.4.0'}
     peerDependencies:
       web-tree-sitter: 0.25.10
@@ -2586,6 +2590,7 @@ packages:
   glob@13.0.5:
     resolution: {integrity: sha512-BzXxZg24Ibra1pbQ/zE7Kys4Ua1ks7Bn6pKLkVPZ9FZe4JQS6/Q7ef3LG1H+k7lUf5l4T3PLSyYyYJVYUvfgTw==}
     engines: {node: 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   google-auth-library@10.5.0:
     resolution: {integrity: sha512-7ABviyMOlX5hIVD60YOfHw4/CxOfBhyduaYB+wbFWCWoni4N7SLcV46hrVRktuBbZjFC9ONyqamZITN7q3n32w==}
@@ -3233,8 +3238,8 @@ packages:
   proper-lockfile@4.1.2:
     resolution: {integrity: sha512-TjNPblN4BwAWMXU8s9AEz4JmQxnD1NNL7bNOY/AKUzyamc379FWASUhc/K1pL2noVb+XmZKLL68cjzLsiOAMaA==}
 
-  psychoscript@0.2.1:
-    resolution: {integrity: sha512-kzDhlTdkk6DurnTMD95Vd98nfw5TFS6Sf4QyxEP0vclAlniB2vt2ZWjNwQ3NKXynfJL4lsbP+wjrRRdqkahUiw==}
+  psychoscript@0.3.0:
+    resolution: {integrity: sha512-S4VohBlR6aXJtitKUZaYJ0OYs7AHjdKqBGYEL+6YoMU0oBFiVTFw8vTPrFujKBRuhjtj5kNu69CCJ/MBk4eM2g==}
     engines: {bun: '>=1.4', node: '>=24'}
     peerDependencies:
       effect: ^4.1.0
@@ -3873,39 +3878,39 @@ snapshots:
 
   '@atcute/varint@1.0.4': {}
 
-  '@atproto-labs/did-resolver@0.3.14':
+  '@atproto-labs/did-resolver@0.4.0':
     dependencies:
-      '@atproto-labs/fetch': 0.4.3
+      '@atproto-labs/fetch': 0.5.0
       '@atproto-labs/pipe': 0.2.5
       '@atproto-labs/simple-store': 0.5.2
       '@atproto-labs/simple-store-memory': 0.2.7
-      '@atproto/did': 0.5.6
+      '@atproto/did': 0.5.7
       zod: 3.25.76
 
-  '@atproto-labs/fetch-node@0.4.6':
+  '@atproto-labs/fetch-node@0.5.0':
     dependencies:
-      '@atproto-labs/fetch': 0.4.3
+      '@atproto-labs/fetch': 0.5.0
       '@atproto-labs/pipe': 0.2.5
       ipaddr.js: 2.5.0
       undici_v6: undici@6.29.1
       undici_v7: undici@7.30.2
       undici_v8: undici@8.12.3
 
-  '@atproto-labs/fetch@0.4.3':
+  '@atproto-labs/fetch@0.5.0':
     dependencies:
       '@atproto-labs/pipe': 0.2.5
 
-  '@atproto-labs/handle-resolver-node@0.2.18':
+  '@atproto-labs/handle-resolver-node@0.2.20':
     dependencies:
-      '@atproto-labs/fetch-node': 0.4.6
-      '@atproto-labs/handle-resolver': 0.4.11
-      '@atproto/did': 0.5.6
+      '@atproto-labs/fetch-node': 0.5.0
+      '@atproto-labs/handle-resolver': 0.4.12
+      '@atproto/did': 0.5.7
 
-  '@atproto-labs/handle-resolver@0.4.11':
+  '@atproto-labs/handle-resolver@0.4.12':
     dependencies:
       '@atproto-labs/simple-store': 0.5.2
       '@atproto-labs/simple-store-memory': 0.2.7
-      '@atproto/did': 0.5.6
+      '@atproto/did': 0.5.7
       zod: 3.25.76
 
   '@atproto-labs/pipe@0.2.5': {}
@@ -3917,35 +3922,34 @@ snapshots:
 
   '@atproto-labs/simple-store@0.5.2': {}
 
-  '@atproto/common-web@0.5.19':
+  '@atproto/car@0.1.0':
     dependencies:
-      '@atproto/lex-data': 0.1.11
-      '@atproto/lex-json': 0.1.10
-      '@atproto/syntax': 0.7.9
-      zod: 3.25.76
-
-  '@atproto/common@0.8.12':
-    dependencies:
-      '@atproto/common-web': 0.5.19
       '@atproto/lex-cbor': 0.1.11
       '@atproto/lex-data': 0.1.11
-      multiformats: 13.4.2
-      pino: 10.4.0
+      tslib: 2.9.1
+      varint: 6.0.0
 
-  '@atproto/crypto@0.5.8':
+  '@atproto/common-web@0.5.21':
+    dependencies:
+      '@atproto/lex-data': 0.1.11
+      '@atproto/lex-json': 0.1.11
+      '@atproto/syntax': 0.8.0
+      zod: 3.25.76
+
+  '@atproto/crypto@0.5.9':
     dependencies:
       '@noble/curves': 1.9.7
       '@noble/hashes': 1.8.0
       uint8arrays: 5.1.1
 
-  '@atproto/did@0.5.6':
+  '@atproto/did@0.5.7':
     dependencies:
       zod: 3.25.76
 
-  '@atproto/lex-builder@0.1.22':
+  '@atproto/lex-builder@0.1.24':
     dependencies:
-      '@atproto/lex-document': 0.1.18
-      '@atproto/lex-schema': 0.3.1
+      '@atproto/lex-document': 0.2.0
+      '@atproto/lex-schema': 0.4.0
       prettier: 3.10.1
       ts-morph: 27.0.2
       tslib: 2.9.1
@@ -3957,11 +3961,11 @@ snapshots:
       cborg: 4.5.8
       tslib: 2.9.1
 
-  '@atproto/lex-client@0.6.1':
+  '@atproto/lex-client@0.7.2':
     dependencies:
       '@atproto/lex-data': 0.1.11
-      '@atproto/lex-rpc': 0.2.1
-      '@atproto/lex-schema': 0.3.1
+      '@atproto/lex-rpc': 0.3.2
+      '@atproto/lex-schema': 0.4.0
       tslib: 2.9.1
     transitivePeerDependencies:
       - bufferutil
@@ -3973,26 +3977,26 @@ snapshots:
       tslib: 2.9.1
       unicode-segmenter: 0.14.5
 
-  '@atproto/lex-document@0.1.18':
+  '@atproto/lex-document@0.2.0':
     dependencies:
       '@atproto/lex-data': 0.1.11
-      '@atproto/lex-schema': 0.3.1
+      '@atproto/lex-schema': 0.4.0
       tslib: 2.9.1
 
-  '@atproto/lex-installer@0.2.11':
+  '@atproto/lex-installer@0.2.16':
     dependencies:
-      '@atproto-labs/did-resolver': 0.3.14
-      '@atproto-labs/fetch-node': 0.4.6
-      '@atproto-labs/handle-resolver': 0.4.11
-      '@atproto-labs/handle-resolver-node': 0.2.18
-      '@atproto/lex-builder': 0.1.22
+      '@atproto-labs/did-resolver': 0.4.0
+      '@atproto-labs/fetch-node': 0.5.0
+      '@atproto-labs/handle-resolver': 0.4.12
+      '@atproto-labs/handle-resolver-node': 0.2.20
+      '@atproto/lex-builder': 0.1.24
       '@atproto/lex-cbor': 0.1.11
       '@atproto/lex-data': 0.1.11
-      '@atproto/lex-document': 0.1.18
-      '@atproto/lex-resolver': 0.4.8
-      '@atproto/lex-rpc': 0.2.1
-      '@atproto/lex-schema': 0.3.1
-      '@atproto/syntax': 0.7.9
+      '@atproto/lex-document': 0.2.0
+      '@atproto/lex-resolver': 0.4.13
+      '@atproto/lex-rpc': 0.3.2
+      '@atproto/lex-schema': 0.4.0
+      '@atproto/syntax': 0.8.0
       prettier: 3.10.1
       tslib: 2.9.1
       yargs: 18.2.0
@@ -4000,78 +4004,84 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@atproto/lex-json@0.1.10':
+  '@atproto/lex-json@0.1.11':
     dependencies:
       '@atproto/lex-data': 0.1.11
       tslib: 2.9.1
 
-  '@atproto/lex-resolver@0.4.8':
+  '@atproto/lex-resolver@0.4.13':
     dependencies:
-      '@atproto-labs/did-resolver': 0.3.14
-      '@atproto/crypto': 0.5.8
+      '@atproto-labs/did-resolver': 0.4.0
+      '@atproto/crypto': 0.5.9
       '@atproto/lex-data': 0.1.11
-      '@atproto/lex-document': 0.1.18
-      '@atproto/lex-rpc': 0.2.1
-      '@atproto/lex-schema': 0.3.1
-      '@atproto/repo': 0.11.7
-      '@atproto/syntax': 0.7.9
+      '@atproto/lex-document': 0.2.0
+      '@atproto/lex-rpc': 0.3.2
+      '@atproto/lex-schema': 0.4.0
+      '@atproto/repo': 0.12.0
+      '@atproto/syntax': 0.8.0
       tslib: 2.9.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@atproto/lex-rpc@0.2.1':
+  '@atproto/lex-rpc@0.3.2':
     dependencies:
       '@atproto/lex-cbor': 0.1.11
       '@atproto/lex-data': 0.1.11
-      '@atproto/lex-json': 0.1.10
-      '@atproto/lex-schema': 0.3.1
-      '@atproto/ws-client': 0.2.2
+      '@atproto/lex-json': 0.1.11
+      '@atproto/lex-schema': 0.4.0
+      '@atproto/ws-client': 0.2.4
       tslib: 2.9.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@atproto/lex-schema@0.3.1':
+  '@atproto/lex-schema@0.4.0':
     dependencies:
       '@atproto/lex-data': 0.1.11
-      '@atproto/syntax': 0.7.9
+      '@atproto/syntax': 0.8.0
       '@standard-schema/spec': 1.1.0
       tslib: 2.9.1
 
-  '@atproto/lex@0.6.1':
+  '@atproto/lex@0.8.0':
     dependencies:
-      '@atproto/lex-builder': 0.1.22
+      '@atproto/lex-builder': 0.1.24
       '@atproto/lex-cbor': 0.1.11
-      '@atproto/lex-client': 0.6.1
+      '@atproto/lex-client': 0.7.2
       '@atproto/lex-data': 0.1.11
-      '@atproto/lex-installer': 0.2.11
-      '@atproto/lex-json': 0.1.10
-      '@atproto/lex-rpc': 0.2.1
-      '@atproto/lex-schema': 0.3.1
+      '@atproto/lex-installer': 0.2.16
+      '@atproto/lex-json': 0.1.11
+      '@atproto/lex-rpc': 0.3.2
+      '@atproto/lex-schema': 0.4.0
       tslib: 2.9.1
       yargs: 18.2.0
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@atproto/repo@0.11.7':
+  '@atproto/repo@0.12.0':
     dependencies:
-      '@atproto/common': 0.8.12
-      '@atproto/common-web': 0.5.19
-      '@atproto/crypto': 0.5.8
+      '@atproto/car': 0.1.0
+      '@atproto/common-web': 0.5.21
+      '@atproto/crypto': 0.5.9
       '@atproto/lex-cbor': 0.1.11
       '@atproto/lex-data': 0.1.11
-      '@atproto/syntax': 0.7.9
-      varint: 6.0.0
+      '@atproto/syntax': 0.8.0
       zod: 3.25.76
 
-  '@atproto/syntax@0.7.9':
+  '@atproto/syntax@0.8.0':
     dependencies:
       iso-datestring-validator: 2.2.2
       tslib: 2.9.1
 
   '@atproto/ws-client@0.2.2':
+    dependencies:
+      ws: 8.23.0
+    transitivePeerDependencies:
+      - bufferutil
+      - utf-8-validate
+
+  '@atproto/ws-client@0.2.4':
     dependencies:
       ws: 8.23.0
     transitivePeerDependencies:
@@ -4291,9 +4301,9 @@ snapshots:
 
   '@babel/runtime@7.29.15': {}
 
-  '@bsky/jetstream@1.0.0(@atproto/lex@0.6.1)':
+  '@bsky/jetstream@1.0.0(@atproto/lex@0.8.0)':
     dependencies:
-      '@atproto/lex': 0.6.1
+      '@atproto/lex': 0.8.0
       '@atproto/lex-cbor': 0.1.11
       '@atproto/ws-client': 0.2.2
     transitivePeerDependencies:
@@ -4858,10 +4868,10 @@ snapshots:
       '@number0/iroh-win32-x64-msvc': 1.2.0
     optional: true
 
-  '@opencode/ai@2.4.1':
+  '@opencode/ai@2.4.3':
     dependencies:
       '@aws-sdk/credential-providers': 3.1057.0
-      '@opencode/schema': 2.4.1
+      '@opencode/schema': 2.4.3
       '@smithy/eventstream-codec': 4.2.14
       '@smithy/util-utf8': 4.2.2
       aws4fetch: 1.0.20
@@ -4870,20 +4880,20 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@opencode/client@2.4.1(effect@4.1.0)':
+  '@opencode/client@2.4.3(effect@4.1.0)':
     dependencies:
-      '@opencode/protocol': 2.4.1
-      '@opencode/schema': 2.4.1
+      '@opencode/protocol': 2.4.3
+      '@opencode/schema': 2.4.3
     optionalDependencies:
       effect: 4.1.0
 
-  '@opencode/codemode@2.4.1':
+  '@opencode/codemode@2.4.3':
     dependencies:
       acorn: 8.15.0
       effect: 4.1.0
-      psychoscript: 0.2.1(effect@4.1.0)
+      psychoscript: 0.3.0(effect@4.1.0)
 
-  '@opencode/core@2.4.1(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10))(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(ws@8.21.0)':
+  '@opencode/core@2.4.3(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10))(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(ws@8.21.0)':
     dependencies:
       '@ai-sdk/provider': 3.0.19
       '@effect/platform-node': 4.1.0(effect@4.1.0)(redis@6.4.0(@opentelemetry/api@1.9.0))
@@ -4896,13 +4906,13 @@ snapshots:
       '@modelcontextprotocol/client': 2.4.0
       '@modelcontextprotocol/core': 2.4.0
       '@modelcontextprotocol/server': 2.4.0
-      '@opencode/ai': 2.4.1
-      '@opencode/codemode': 2.4.1
-      '@opencode/plugin': 2.4.1(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10))(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
-      '@opencode/plugin-browser': 2.4.1(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10))(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
+      '@opencode/ai': 2.4.3
+      '@opencode/codemode': 2.4.3
+      '@opencode/plugin': 2.4.3(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10))(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
+      '@opencode/plugin-browser': 2.4.3(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10))(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
       '@opencode/pty': 0.6.0
-      '@opencode/schema': 2.4.1
-      '@opencode/util': 2.4.1(@opentelemetry/semantic-conventions@1.45.0)(redis@6.4.0(@opentelemetry/api@1.9.0))
+      '@opencode/schema': 2.4.3
+      '@opencode/util': 2.4.3(@opentelemetry/semantic-conventions@1.45.0)(redis@6.4.0(@opentelemetry/api@1.9.0))
       '@parcel/watcher': 2.5.1
       '@silvia-odwyer/photon-node': 0.3.4
       '@standard-schema/spec': 1.1.0
@@ -4991,7 +5001,7 @@ snapshots:
       - vite-plugin-solid
       - ws
 
-  '@opencode/core@2.4.1(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10))(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(ws@8.23.0)':
+  '@opencode/core@2.4.3(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10))(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(ws@8.23.0)':
     dependencies:
       '@ai-sdk/provider': 3.0.19
       '@effect/platform-node': 4.1.0(effect@4.1.0)(redis@6.4.0(@opentelemetry/api@1.9.0))
@@ -5004,13 +5014,13 @@ snapshots:
       '@modelcontextprotocol/client': 2.4.0
       '@modelcontextprotocol/core': 2.4.0
       '@modelcontextprotocol/server': 2.4.0
-      '@opencode/ai': 2.4.1
-      '@opencode/codemode': 2.4.1
-      '@opencode/plugin': 2.4.1(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10))(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
-      '@opencode/plugin-browser': 2.4.1(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10))(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
+      '@opencode/ai': 2.4.3
+      '@opencode/codemode': 2.4.3
+      '@opencode/plugin': 2.4.3(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10))(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
+      '@opencode/plugin-browser': 2.4.3(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10))(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
       '@opencode/pty': 0.6.0
-      '@opencode/schema': 2.4.1
-      '@opencode/util': 2.4.1(@opentelemetry/semantic-conventions@1.45.0)(redis@6.4.0(@opentelemetry/api@1.9.0))
+      '@opencode/schema': 2.4.3
+      '@opencode/util': 2.4.3(@opentelemetry/semantic-conventions@1.45.0)(redis@6.4.0(@opentelemetry/api@1.9.0))
       '@parcel/watcher': 2.5.1
       '@silvia-odwyer/photon-node': 0.3.4
       '@standard-schema/spec': 1.1.0
@@ -5099,11 +5109,11 @@ snapshots:
       - vite-plugin-solid
       - ws
 
-  '@opencode/plugin-browser@2.4.1(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10))(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))':
+  '@opencode/plugin-browser@2.4.3(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10))(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))':
     dependencies:
-      '@opencode/plugin': 2.4.1(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10))(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
-      '@opencode/schema': 2.4.1
-      '@opencode/util': 2.4.1(@opentelemetry/semantic-conventions@1.45.0)(redis@6.4.0(@opentelemetry/api@1.9.0))
+      '@opencode/plugin': 2.4.3(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10))(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
+      '@opencode/schema': 2.4.3
+      '@opencode/util': 2.4.3(@opentelemetry/semantic-conventions@1.45.0)(redis@6.4.0(@opentelemetry/api@1.9.0))
       effect: 4.1.0
     transitivePeerDependencies:
       - '@opencode/theme'
@@ -5120,17 +5130,17 @@ snapshots:
       - vite
       - vite-plugin-solid
 
-  '@opencode/plugin@2.4.1(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10))(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))':
+  '@opencode/plugin@2.4.3(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10))(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))':
     dependencies:
       '@ai-sdk/provider': 3.0.8
-      '@opencode/ai': 2.4.1
-      '@opencode/client': 2.4.1(effect@4.1.0)
-      '@opencode/protocol': 2.4.1
-      '@opencode/schema': 2.4.1
-      '@opencode/util': 2.4.1(@opentelemetry/semantic-conventions@1.45.0)(redis@6.4.0(@opentelemetry/api@1.9.0))
+      '@opencode/ai': 2.4.3
+      '@opencode/client': 2.4.3(effect@4.1.0)
+      '@opencode/protocol': 2.4.3
+      '@opencode/schema': 2.4.3
+      '@opencode/util': 2.4.3(@opentelemetry/semantic-conventions@1.45.0)(redis@6.4.0(@opentelemetry/api@1.9.0))
       effect: 4.1.0
     optionalDependencies:
-      '@opentui/core': 0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10)
+      '@opentui/core': 0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10)
       vite: 8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)
     transitivePeerDependencies:
       - '@opentelemetry/sdk-trace-web'
@@ -5140,9 +5150,9 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@opencode/protocol@2.4.1':
+  '@opencode/protocol@2.4.3':
     dependencies:
-      '@opencode/schema': 2.4.1
+      '@opencode/schema': 2.4.3
       effect: 4.1.0
 
   '@opencode/pty-darwin-arm64@0.6.0':
@@ -5180,19 +5190,19 @@ snapshots:
       '@opencode/pty-win32-arm64': 0.6.0
       '@opencode/pty-win32-x64': 0.6.0
 
-  '@opencode/schema@2.4.1':
+  '@opencode/schema@2.4.3':
     dependencies:
       '@standard-schema/spec': 1.1.0
       effect: 4.1.0
 
-  '@opencode/sdk@2.4.1(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10))(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(typescript@6.0.3)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(web-tree-sitter@0.25.10)(ws@8.23.0)':
+  '@opencode/sdk@2.4.3(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10))(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(typescript@6.0.3)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(web-tree-sitter@0.25.10)(ws@8.23.0)':
     dependencies:
-      '@opencode/client': 2.4.1(effect@4.1.0)
-      '@opencode/core': 2.4.1(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10))(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(ws@8.23.0)
-      '@opencode/plugin': 2.4.1(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10))(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
-      '@opencode/schema': 2.4.1
-      '@opencode/server': 2.4.1(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10))(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(typescript@6.0.3)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(web-tree-sitter@0.25.10)(ws@8.23.0)
-      '@opencode/util': 2.4.1(@opentelemetry/semantic-conventions@1.45.0)(redis@6.4.0(@opentelemetry/api@1.9.0))
+      '@opencode/client': 2.4.3(effect@4.1.0)
+      '@opencode/core': 2.4.3(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10))(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(ws@8.23.0)
+      '@opencode/plugin': 2.4.3(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10))(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
+      '@opencode/schema': 2.4.3
+      '@opencode/server': 2.4.3(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10))(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(typescript@6.0.3)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(web-tree-sitter@0.25.10)(ws@8.23.0)
+      '@opencode/util': 2.4.3(@opentelemetry/semantic-conventions@1.45.0)(redis@6.4.0(@opentelemetry/api@1.9.0))
       effect: 4.1.0
     transitivePeerDependencies:
       - '@ai-sdk/provider-utils'
@@ -5263,15 +5273,15 @@ snapshots:
       - web-tree-sitter
       - ws
 
-  '@opencode/server@2.4.1(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10))(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(typescript@6.0.3)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(web-tree-sitter@0.25.10)(ws@8.23.0)':
+  '@opencode/server@2.4.3(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10))(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(typescript@6.0.3)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(web-tree-sitter@0.25.10)(ws@8.23.0)':
     dependencies:
       '@effect/platform-node': 4.1.0(effect@4.1.0)(redis@6.4.0(@opentelemetry/api@1.9.0))
       '@effect/platform-node-shared': 4.1.0(effect@4.1.0)
-      '@opencode/core': 2.4.1(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10))(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(ws@8.23.0)
-      '@opencode/protocol': 2.4.1
-      '@opencode/schema': 2.4.1
-      '@opencode/simulation': 2.4.1(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(typescript@6.0.3)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(web-tree-sitter@0.25.10)
-      '@opencode/util': 2.4.1(@opentelemetry/semantic-conventions@1.45.0)(redis@6.4.0(@opentelemetry/api@1.9.0))
+      '@opencode/core': 2.4.3(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10))(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(ws@8.23.0)
+      '@opencode/protocol': 2.4.3
+      '@opencode/schema': 2.4.3
+      '@opencode/simulation': 2.4.3(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(typescript@6.0.3)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(web-tree-sitter@0.25.10)
+      '@opencode/util': 2.4.3(@opentelemetry/semantic-conventions@1.45.0)(redis@6.4.0(@opentelemetry/api@1.9.0))
       effect: 4.1.0
     transitivePeerDependencies:
       - '@ai-sdk/provider-utils'
@@ -5342,14 +5352,14 @@ snapshots:
       - web-tree-sitter
       - ws
 
-  '@opencode/simulation@2.4.1(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(typescript@6.0.3)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(web-tree-sitter@0.25.10)':
+  '@opencode/simulation@2.4.3(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(typescript@6.0.3)(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(web-tree-sitter@0.25.10)':
     dependencies:
-      '@opencode/ai': 2.4.1
-      '@opencode/core': 2.4.1(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10))(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(ws@8.21.0)
-      '@opencode/plugin': 2.4.1(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10))(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
-      '@opencode/protocol': 2.4.1
-      '@opencode/util': 2.4.1(@opentelemetry/semantic-conventions@1.45.0)(redis@6.4.0(@opentelemetry/api@1.9.0))
-      '@opentui/core': 0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10)
+      '@opencode/ai': 2.4.3
+      '@opencode/core': 2.4.3(@ai-sdk/provider-utils@5.0.83(zod@3.25.76))(@aws-sdk/credential-provider-node@3.972.99)(@libsql/client@0.14.0)(@opentelemetry/api@1.9.0)(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10))(@smithy/signature-v4@5.7.5)(graphql@16.15.0)(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))(ws@8.21.0)
+      '@opencode/plugin': 2.4.3(@opentelemetry/semantic-conventions@1.45.0)(@opentui/core@0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10))(redis@6.4.0(@opentelemetry/api@1.9.0))(vite@8.3.8(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
+      '@opencode/protocol': 2.4.3
+      '@opencode/util': 2.4.3(@opentelemetry/semantic-conventions@1.45.0)(redis@6.4.0(@opentelemetry/api@1.9.0))
+      '@opentui/core': 0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10)
       effect: 4.1.0
       ws: 8.21.0
     transitivePeerDependencies:
@@ -5419,7 +5429,7 @@ snapshots:
       - vite-plugin-solid
       - web-tree-sitter
 
-  '@opencode/util@2.4.1(@opentelemetry/semantic-conventions@1.45.0)(redis@6.4.0(@opentelemetry/api@1.9.0))':
+  '@opencode/util@2.4.3(@opentelemetry/semantic-conventions@1.45.0)(redis@6.4.0(@opentelemetry/api@1.9.0))':
     dependencies:
       '@effect/opentelemetry': 4.1.0(@opentelemetry/api-logs@0.219.0)(@opentelemetry/api@1.9.0)(@opentelemetry/resources@2.8.0(@opentelemetry/api@1.9.0))(@opentelemetry/sdk-logs@0.219.0(@opentelemetry/api@1.9.0))(@opentelemetry/sdk-metrics@2.8.0(@opentelemetry/api@1.9.0))(@opentelemetry/sdk-trace-base@2.8.0(@opentelemetry/api@1.9.0))(@opentelemetry/sdk-trace-node@2.8.0(@opentelemetry/api@1.9.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.1.0)
       '@effect/platform-node': 4.1.0(effect@4.1.0)(redis@6.4.0(@opentelemetry/api@1.9.0))
@@ -5527,45 +5537,45 @@ snapshots:
 
   '@opentelemetry/semantic-conventions@1.45.0': {}
 
-  '@opentui/core-darwin-arm64@0.9.4':
+  '@opentui/core-darwin-arm64@0.9.9':
     optional: true
 
-  '@opentui/core-darwin-x64@0.9.4':
+  '@opentui/core-darwin-x64@0.9.9':
     optional: true
 
-  '@opentui/core-linux-arm64-musl@0.9.4':
+  '@opentui/core-linux-arm64-musl@0.9.9':
     optional: true
 
-  '@opentui/core-linux-arm64@0.9.4':
+  '@opentui/core-linux-arm64@0.9.9':
     optional: true
 
-  '@opentui/core-linux-x64-musl@0.9.4':
+  '@opentui/core-linux-x64-musl@0.9.9':
     optional: true
 
-  '@opentui/core-linux-x64@0.9.4':
+  '@opentui/core-linux-x64@0.9.9':
     optional: true
 
-  '@opentui/core-win32-arm64@0.9.4':
+  '@opentui/core-win32-arm64@0.9.9':
     optional: true
 
-  '@opentui/core-win32-x64@0.9.4':
+  '@opentui/core-win32-x64@0.9.9':
     optional: true
 
-  '@opentui/core@0.9.4(typescript@6.0.3)(web-tree-sitter@0.25.10)':
+  '@opentui/core@0.9.9(typescript@6.0.3)(web-tree-sitter@0.25.10)':
     dependencies:
       bun-ffi-structs: 0.3.1(typescript@6.0.3)
       diff: 9.0.0
       string-width: 7.2.0
       web-tree-sitter: 0.25.10
     optionalDependencies:
-      '@opentui/core-darwin-arm64': 0.9.4
-      '@opentui/core-darwin-x64': 0.9.4
-      '@opentui/core-linux-arm64': 0.9.4
-      '@opentui/core-linux-arm64-musl': 0.9.4
-      '@opentui/core-linux-x64': 0.9.4
-      '@opentui/core-linux-x64-musl': 0.9.4
-      '@opentui/core-win32-arm64': 0.9.4
-      '@opentui/core-win32-x64': 0.9.4
+      '@opentui/core-darwin-arm64': 0.9.9
+      '@opentui/core-darwin-x64': 0.9.9
+      '@opentui/core-linux-arm64': 0.9.9
+      '@opentui/core-linux-arm64-musl': 0.9.9
+      '@opentui/core-linux-x64': 0.9.9
+      '@opentui/core-linux-x64-musl': 0.9.9
+      '@opentui/core-win32-arm64': 0.9.9
+      '@opentui/core-win32-x64': 0.9.9
     transitivePeerDependencies:
       - typescript
 
@@ -7133,7 +7143,7 @@ snapshots:
       retry: 0.12.0
       signal-exit: 3.0.7
 
-  psychoscript@0.2.1(effect@4.1.0):
+  psychoscript@0.3.0(effect@4.1.0):
     dependencies:
       acorn: 8.15.0
     optionalDependencies:
