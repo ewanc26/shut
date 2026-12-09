@@ -60,6 +60,28 @@ public instance is `@shut.croft.click`, served from `https://shut-labeller.croft
 `pnpm lint`, `pnpm check`, `pnpm test`, `pnpm build`, and `docker build -t shut .` for changes to
 the Dockerfile, dependencies or layout.
 
+## Releases and deployment
+
+A release is a version bump on `main`, then a `v*` tag. Deployment is automatic; agents do not
+deploy by hand.
+
+- Bump `"version"` to the same value in the root, `labeller/` and `website/` `package.json` files.
+  Release commits are titled `chore: release X.Y.Z`.
+- Merge to `main` first. Only tags on `origin/main` are deployed.
+- Tag the release commit `vX.Y.Z` and push the tag. Publish a GitHub release for it.
+- On the Mac, `~/bin/shut-deploy.sh`, run every 5 minutes by launchd (`uk.ewancroft.shut-deploy`),
+  deploys the newest such tag. It checks out the tag in a separate clone,
+  `~/Library/Application Support/shut-deploy`, rebuilds and recreates the `shut` and
+  `shut-backfill` containers from the Compose stack in `/Volumes/Storage/Server/stack`, waits for
+  `shut` to report healthy, and restarts the monitor (`local.shut-monitor`), which runs from the
+  same clone.
+- Each tag is deployed once. A tag whose deploy fails is not retried until a newer tag appears.
+  Failures are logged to `~/Library/Logs/shut-deploy.log` and shown as a notification.
+- The Compose stack is outside this repository and is not under git. Changes to it, and to the
+  launchd jobs, are made on the Mac, not in a pull request.
+- Do not build images from the development checkout for deployment. The deploy clone is the only
+  source the stack builds from.
+
 ## File naming
 
 Source files are named `<scope>/<atom>.<ext>`. The directory is the scope: the module, feature or layer the code belongs to. The file name is one atom: one concept, named in lowercase words joined by `_`. Pair an interface with its implementation under the same atom name. Avoid catch-all names such as `utils`, `misc`, `common2` or `helpers_final`. Framework-reserved names such as `+page.svelte` and `vite.config.ts` keep their required form.
