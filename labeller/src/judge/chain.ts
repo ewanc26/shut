@@ -1,4 +1,5 @@
 // Tries each service in turn, so one that is rate limited or down does not stop the judge.
+import { lines } from '../log/logger.js';
 import { ChatError } from './chat.js';
 import type { Generate } from './model.js';
 import { DEFAULT_PAUSE_MS, TIMEOUT_MS } from './shadow.js';
@@ -31,7 +32,7 @@ export interface ChainOptions {
  */
 export function chain(
 	links: readonly Link[],
-	{ timeoutMs = TIMEOUT_MS, log = console.log }: ChainOptions = {}
+	{ timeoutMs = TIMEOUT_MS, log = lines('judge') }: ChainOptions = {}
 ): Generate {
 	const pausedUntil = new Map<Link, number>();
 
@@ -57,10 +58,10 @@ export function chain(
 					const until = Date.now() + (retryAfterMs || DEFAULT_PAUSE_MS);
 					pausedUntil.set(link, until);
 					limitEnds = Math.min(limitEnds, until);
-					log(`judge: ${link.name} is rate limited until ${new Date(until).toISOString()}`);
+					log(`${link.name} rate limited until ${new Date(until).toISOString()}`);
 				} else {
 					failure = { error };
-					log(`judge: ${link.name} failed: ${name ?? 'error'}${status ? ` ${status}` : ''}`);
+					log(`${link.name} failed: ${name ?? 'error'}${status ? ` ${status}` : ''}`);
 				}
 			}
 		}

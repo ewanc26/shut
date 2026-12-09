@@ -3,6 +3,7 @@
 // the list's choices look like apart from the terms themselves, and is no wiser than the list.
 import { readFileSync, renameSync, writeFileSync } from 'node:fs';
 import { detect } from '../detect/match.js';
+import { logger } from '../log/logger.js';
 import {
 	add,
 	emptyCounts,
@@ -80,12 +81,15 @@ export function learner(counts: Counts = emptyCounts(), minDocs = MIN_DOCS) {
 }
 
 /** Counts from an earlier run. Starts afresh if there are none or they cannot be read. */
-export function loadCounts(path: string, warn: (line: string) => void = console.warn): Counts {
+export function loadCounts(
+	path: string,
+	warn: (line: string) => void = (line) => logger('learner').warn(line)
+): Counts {
 	try {
 		return parse(readFileSync(path, 'utf8'));
 	} catch (error) {
 		if ((error as NodeJS.ErrnoException).code !== 'ENOENT')
-			warn('learner: the saved counts cannot be read, so it starts afresh.');
+			warn('the saved counts cannot be read, so it starts afresh.');
 		return emptyCounts();
 	}
 }

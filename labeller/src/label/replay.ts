@@ -3,6 +3,7 @@
 // exhaust the labeller.
 import { encode, toBytes } from '@atcute/cbor';
 import type { LabelerServer } from '@skyware/labeler';
+import { logger } from '../log/logger.js';
 import { paced } from './pace.js';
 
 export const BATCH_SIZE = 500;
@@ -136,7 +137,7 @@ export function batchedReplay(
 			}
 			await replay(socket, from, subscribe);
 		} catch (error) {
-			console.error('Could not replay labels:', error);
+			logger('replay').error('could not replay labels', { error });
 			fail(socket, 'InternalServerError', 'An unknown error occurred');
 		}
 	};

@@ -1,5 +1,6 @@
 // Fetches the existing profile of each account seen posting, once. Later edits arrive on
 // the stream, so there is no need to look again.
+import { logger } from '../log/logger.js';
 import { limitedFetch } from '../http/rate_limit.js';
 
 export const APPVIEW = 'https://public.api.bsky.app';
@@ -106,7 +107,10 @@ export function profileLookup({
 				for (const did of batch) if (!stale.has(did)) deliver(did, profiles.get(did));
 			} catch (error) {
 				waitUntil = now() + BACKOFF_MS;
-				console.warn('Could not fetch profiles:', (error as Error).message);
+				logger('profile').warn('could not fetch profiles, backing off', {
+					error,
+					backoffMs: BACKOFF_MS
+				});
 			} finally {
 				flying.clear();
 				stale.clear();

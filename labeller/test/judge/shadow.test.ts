@@ -51,7 +51,7 @@ describe('shadowJudge', () => {
 		shadow.offer('at://one', ['secret words']);
 		shadow.offer('at://two', ['other words']);
 		await shadow.idle();
-		assert.deepEqual(lines, ['judge would label at://one']);
+		assert.deepEqual(lines, ['would label at://one']);
 		assert.equal(shadow.total().ordinary, 1);
 	});
 
@@ -61,7 +61,7 @@ describe('shadowJudge', () => {
 		});
 		shadow.offer('at://one', ['secret words']);
 		await shadow.idle();
-		assert.deepEqual(lines, ['judge failed: Error 500']);
+		assert.deepEqual(lines, ['failed: Error 500']);
 		assert.equal(shadow.waiting(), 0);
 	});
 
@@ -89,7 +89,7 @@ describe('shadowJudge', () => {
 		shadow.offer('at://b', ['b']);
 		assert.deepEqual(asked, ['a']);
 		assert.equal(shadow.waiting(), 2);
-		assert.equal(lines[0], 'judge paused by a rate limit until 2026-01-01T00:01:00.000Z');
+		assert.equal(lines[0], 'paused by a rate limit until 2026-01-01T00:01:00.000Z');
 		closed = false;
 		await vi.advanceTimersByTimeAsync(60_000);
 		await shadow.idle();
@@ -104,7 +104,7 @@ describe('shadowJudge', () => {
 		});
 		shadow.offer('at://a', ['a']);
 		await shadow.idle();
-		assert.equal(lines[0], 'judge paused by a rate limit until 2026-01-01T01:00:00.000Z');
+		assert.equal(lines[0], 'paused by a rate limit until 2026-01-01T01:00:00.000Z');
 		await vi.advanceTimersByTimeAsync(60 * 60 * 1000 - 1);
 		assert.equal(shadow.total().calls, 1);
 		await vi.advanceTimersByTimeAsync(1);
@@ -134,7 +134,7 @@ describe('shadowJudge', () => {
 		assert.deepEqual(lines, []);
 		await reply('incel');
 		assert.deepEqual(asked, ['old', 'new']);
-		assert.deepEqual(lines, ['judge would label at://a']);
+		assert.deepEqual(lines, ['would label at://a']);
 	});
 
 	it('holds records over the daily limit until the next day', async () => {
@@ -224,7 +224,7 @@ describe('shadowJudge', () => {
 		assert.equal(shadow.total().calls, 1);
 		assert.equal(shadow.total().failed, 0);
 		assert.equal(lines.length, 1);
-		assert.match(lines[0] ?? '', /^judge totals: calls=1 /);
+		assert.match(lines[0] ?? '', /^totals: calls=1 /);
 	});
 });
 

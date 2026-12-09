@@ -11,8 +11,10 @@ import { backfillQueue } from '../backfill/queue.js';
 import { scan, type Tally } from '../backfill/scan.js';
 import { limitedFetch } from '../http/rate_limit.js';
 import { POST } from '../label/reconcile.js';
+import { logger } from '../log/logger.js';
 import { pauseReason } from '../schedule/advice.js';
 
+const log = logger('backfill');
 const SERVICE = 'https://jetstream.us-east.bsky.network';
 const REPORT_MS = 10_000;
 const SCHEDULE_CHECK_MS = 10_000;
@@ -66,10 +68,19 @@ const queue = backfillQueue(path);
 const from = queue.cursor();
 const started = Date.now();
 let reported = 0;
-const describe = ({ events, posts, matched, seq, time }: Tally) =>
-	`${events} events, ${posts} posts, ${matched} matches, ${queue.size()} queued, ${skipped} skipped, ` +
-	`${(bytes / 1e6).toFixed(1)} MB, ${Math.round(posts / ((Date.now() - started) / 1000))} posts/s, ` +
-	`${(used() / 1024 ** 2).toFixed(1)} MiB on disk, at ${seq}${time ? ` (${time})` : ''}`;
+/** The figures for a progress line: counts, throughput, disk use and the stream position. */
+const figures = ({ events, posts, matched, seq, time }: Tally) => ({
+	events,
+	posts,
+	matches: matched,
+	queued: queue.size(),
+	skipped,
+	megabytes: (bytes / 1e6).toFixed(1),
+	postsPerSecond: Math.round(posts / ((Date.now() - started) / 1000)),
+	diskMiB: (used() / 1024 ** 2).toFixed(1),
+	seq,
+	time
+});
 
 /** Why the monitor says to wait, if it does. The archive waits too, so no delay limit. */
 const busy = () => {
@@ -77,7 +88,7 @@ const busy = () => {
 	return file ? pauseReason(file) : undefined;
 };
 
-console.log(`Scanning from ${from} into ${path}`);
+log.info('scanning', { from, path });
 const jetstream = new Jetstream({ service: SERVICE, apiKey, fetchImpl: counted });
 
 /** Scans until the end, a stop, or advice to pause. Answers whether it paused. */
@@ -86,7 +97,7 @@ async function pass(): Promise<boolean> {
 	const watch = setInterval(() => {
 		const reason = busy();
 		if (reason === undefined || pause.signal.aborted) return;
-		console.log(`Pausing: ${reason}`);
+		log.info('pausing', { reason });
 		pause.abort();
 	}, SCHEDULE_CHECK_MS);
 	const signal = AbortSignal.any([stop.signal, pause.signal]);
@@ -97,7 +108,8 @@ async function pass(): Promise<boolean> {
 		signal,
 		// Other messages can quote a record, and post text stays out of logs.
 		onError: (error) => {
-			if (error.name === 'DownloadError') console.warn(error.name, error.message);
+			if (error.name === 'DownloadError')
+				log.warn('archive download failed', { error: error.message });
 			else skipped++;
 		}
 	});
@@ -108,7 +120,7 @@ async function pass(): Promise<boolean> {
 			report: (progress) => {
 				if (Date.now() - reported < REPORT_MS) return;
 				reported = Date.now();
-				console.log(describe(progress));
+				log.info('progress', figures(progress));
 			}
 		});
 		if (pause.signal.aborted && !stop.signal.aborted) return true;
@@ -117,11 +129,15 @@ async function pass(): Promise<boolean> {
 			: stop.signal.aborted
 				? 'Stopped'
 				: 'Reached the end';
-		console.log(`${ending}: ${describe(tally)}`);
+		log.info(ending, figures(tally));
 	} catch (error) {
 		if (!signal.aborted) throw error;
 		if (!stop.signal.aborted) return true;
-		console.log(`Stopped at ${queue.cursor()}: ${queue.size()} queued, ${bytes} bytes.`);
+		log.info('stopped', {
+			cursor: queue.cursor(),
+			queued: queue.size(),
+			megabytes: (bytes / 1e6).toFixed(1)
+		});
 	} finally {
 		clearInterval(watch);
 	}
@@ -131,11 +147,11 @@ async function pass(): Promise<boolean> {
 try {
 	do {
 		const reason = busy();
-		if (reason !== undefined) console.log(`Waiting: ${reason}`);
+		if (reason !== undefined) log.info('waiting for the Mac to be calm', { reason });
 		while (busy() !== undefined && !stop.signal.aborted)
 			await wait(SCHEDULE_CHECK_MS, undefined, { signal: stop.signal }).catch(() => {});
 		if (stop.signal.aborted) break;
-		if (reason !== undefined) console.log(`Resuming from ${queue.cursor()}`);
+		if (reason !== undefined) log.info('resuming', { cursor: queue.cursor() });
 	} while (await pass());
 } finally {
 	queue.close();

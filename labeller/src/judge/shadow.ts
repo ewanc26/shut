@@ -1,4 +1,5 @@
 // Runs the model beside the labeller. It only logs, and must never delay or stop labelling.
+import { lines } from '../log/logger.js';
 import type { Answer } from './model.js';
 import { MAX_AGE_MS, pendingQueue, type Pending } from './queue.js';
 
@@ -33,7 +34,7 @@ export function shadowJudge({
 	dailyLimit,
 	queueLimit,
 	timeoutMs = TIMEOUT_MS,
-	log = console.log
+	log = lines('judge')
 }: ShadowOptions) {
 	const stop = new AbortController();
 	const queue = pendingQueue(queueLimit);
@@ -62,7 +63,7 @@ export function shadowJudge({
 
 	const report = () =>
 		log(
-			`judge totals: ${Object.entries({ ...total, waiting: queue.size() })
+			`totals: ${Object.entries({ ...total, waiting: queue.size() })
 				.map(([name, count]) => `${name}=${count}`)
 				.join(' ')}`
 		);
@@ -109,7 +110,7 @@ export function shadowJudge({
 			const answer = await ask(entry.segments, signal);
 			total[answer.sense] += 1;
 			// The address and decision only: logs never hold post text.
-			if (answer.sense === 'incel' && !withdrawn) log(`judge would label ${entry.uri}`);
+			if (answer.sense === 'incel' && !withdrawn) log(`would label ${entry.uri}`);
 		} catch (error) {
 			if (stop.signal.aborted) return;
 			// The error's kind only, in case a message echoes the request.
@@ -118,11 +119,11 @@ export function shadowJudge({
 				total.rateLimited += 1;
 				pausedUntil = Date.now() + (retryAfterMs || DEFAULT_PAUSE_MS);
 				if (!withdrawn) queue.restore(entry);
-				log(`judge paused by a rate limit until ${new Date(pausedUntil).toISOString()}`);
+				log(`paused by a rate limit until ${new Date(pausedUntil).toISOString()}`);
 				return;
 			}
 			total.failed += 1;
-			log(`judge failed: ${name ?? 'error'}${status ? ` ${status}` : ''}`);
+			log(`failed: ${name ?? 'error'}${status ? ` ${status}` : ''}`);
 		}
 	}
 
