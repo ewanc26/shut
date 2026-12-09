@@ -8,7 +8,10 @@ import { setTimeout as wait } from 'node:timers/promises';
 import { parseArgs } from 'node:util';
 import { writeAdvice, writeJson } from '../schedule/advice.js';
 import { measure } from '../schedule/metrics.js';
+import { logger } from '../log/logger.js';
 import { decide, DEFAULT_LIMITS, type State } from '../schedule/policy.js';
+
+const log = logger('monitor');
 
 /** Measured often while the load is changing or the work is paused. */
 const ACTIVE_MS = 30_000;
@@ -52,15 +55,22 @@ function previous(): State | undefined {
 let state = previous();
 for (;;) {
 	const sample = await measure().catch((error: Error) => {
-		console.warn('Could not measure:', error.message);
+		log.warn('could not measure', { error });
 		return undefined;
 	});
 	const was = state?.pause ?? false;
 	state = decide(state, sample, Date.now(), limits);
 	writeAdvice(file, { pause: state.pause, reason: state.reason, at: state.seenAt });
 	writeJson(statePath, state);
+	log.debug('measured', {
+		cpu: sample && sample.cpu.toFixed(2),
+		pause: state.pause,
+		reason: state.reason
+	});
 	if (state.pause !== was)
-		console.log(`${new Date().toISOString()} ${state.pause ? 'pause' : 'run'}: ${state.reason}`);
+		log.info(state.pause ? 'pausing the labeller and backfill' : 'resuming', {
+			reason: state.reason
+		});
 	if (values.once) break;
 	const calm = !state.pause && state.reason === 'calm';
 	await wait(calm ? CALM_MS : ACTIVE_MS);

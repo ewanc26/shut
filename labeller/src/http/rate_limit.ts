@@ -2,6 +2,8 @@
 // rate limiter in Ewan Croft's @ewanc26/croft-click-core, for any request rather than
 // repository writes.
 
+import { logger } from '../log/logger.js';
+
 /** Share of an advertised quota left unused. */
 export const HEADROOM = 0.15;
 /** The wait after a 429 that says nothing about when to return. */
@@ -124,7 +126,7 @@ export function limitedFetch({
 	timeoutMs,
 	request = fetch,
 	clock: time,
-	warn = console.warn
+	warn = (message) => logger('rate-limit').warn(message)
 }: LimitedOptions = {}): typeof fetch {
 	const hosts = new Map<string, ReturnType<typeof rateLimiter>>();
 

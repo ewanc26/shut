@@ -90,7 +90,7 @@ describe('chatHost', () => {
 		await judge.idle();
 		assert.equal(judge.total().rateLimited, 1);
 		assert.equal(judge.waiting(), 1);
-		assert.match(lines[0] ?? '', /^judge paused by a rate limit/);
+		assert.match(lines[0] ?? '', /^paused by a rate limit/);
 		judge.close();
 	});
 

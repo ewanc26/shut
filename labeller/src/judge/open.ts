@@ -1,4 +1,5 @@
 // Starts the chosen services, in the order they are to be tried.
+import { logger } from '../log/logger.js';
 import { chain, type Link } from './chain.js';
 import { chatHost } from './chat.js';
 import { openHost, type Host } from './host.js';
@@ -33,10 +34,10 @@ export async function openBackends(
 			const host = await open(backend, directory);
 			hosts.push(host);
 			links.push({ name: backend.provider, generate: host.generate });
-			console.log(`Judge ready: ${describeBackend(backend)}`);
+			logger('judge').info('backend ready', { backend: describeBackend(backend) });
 		} catch (error) {
 			failure = error;
-			console.warn(`judge: ${backend.provider} did not start:`, (error as Error).message);
+			logger('judge').warn('backend did not start', { provider: backend.provider, error });
 		}
 	}
 	const [only] = hosts;

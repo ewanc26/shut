@@ -16,7 +16,10 @@ import { pauseReason } from '../schedule/advice.js';
 import { gate } from '../schedule/gate.js';
 import { loadCursor, saveCursor } from '../stream/cursor.js';
 import { describeStreamError } from '../stream/error_message.js';
+import { logger } from '../log/logger.js';
 import { readConfig, type Config } from './config.js';
+
+const log = logger('server');
 
 /** Replayed after a restart. Reprocessing is harmless, gaps are not. */
 const REWIND_MICROSECONDS = 5_000_000;
@@ -37,7 +40,7 @@ const server = new LabelerServer({
 batchedReplay(server);
 const store = await serverStore(server);
 const moved = await moveProfileLabels(server, store);
-if (moved) console.log(`moved ${moved} profiles onto the profile label`);
+if (moved) log.info('moved profiles onto the profile label', { profiles: moved });
 
 // Started beside the labeller: records arriving before it is ready go unjudged.
 let judge: ReturnType<typeof shadowJudge> | undefined;
@@ -54,7 +57,7 @@ async function startJudge({ backends, dailyLimit }: NonNullable<Config['judge']>
 		});
 		if (paused) judge.hold();
 	} catch (error) {
-		console.warn('The judge is off, it did not start:', (error as Error).message);
+		log.warn('judge did not start, so it is off', { error });
 	}
 }
 if (config.judge) void startJudge(config.judge);
@@ -67,9 +70,9 @@ function saveLearning() {
 	if (!student) return;
 	try {
 		saveCounts(countsPath, student.counts);
-		console.log(describeLearner(student));
+		log.info('learner saved', { summary: describeLearner(student) });
 	} catch (error) {
-		console.warn('learner: could not save:', (error as Error).message);
+		log.warn('learner could not save', { error });
 	}
 }
 const learnerSaver = student && setInterval(saveLearning, LEARNER_SAVE_MS);
@@ -77,7 +80,7 @@ const learnerSaver = student && setInterval(saveLearning, LEARNER_SAVE_MS);
 await new Promise<void>((resolve, reject) => {
 	server.start({ host: config.host, port: config.port }, (error, address) => {
 		if (error) return reject(error);
-		console.log(`Labeller listening on ${address}`);
+		log.info('listening', { address });
 		resolve();
 	});
 });
@@ -95,7 +98,7 @@ function enqueue(work: () => Promise<void>) {
 		} catch (error) {
 			// Exit without advancing, so the supervisor restarts us at this event.
 			failed = true;
-			console.error('Could not process an event:', error);
+			log.error('could not process an event, shutting down', { error });
 			void shutdown(1);
 		}
 	});
@@ -105,12 +108,14 @@ async function apply(change: Change) {
 	const outcome = await reconcile(change, store, config.did);
 	if (outcome?.applied.length && outcome.verdict) {
 		const { strong, weak, template } = outcome.verdict;
-		console.log(
-			`labelled ${outcome.uri} ${outcome.applied.join(', ')} [${[...strong, ...weak, ...template].join(', ')}]`
-		);
+		log.info('labelled', {
+			uri: outcome.uri,
+			applied: outcome.applied.join(','),
+			verdict: [...strong, ...weak, ...template].join(',')
+		});
 	}
 	if (outcome?.negated.length) {
-		console.log(`negated ${outcome.uri} ${outcome.negated.join(', ')}`);
+		log.info('negated', { uri: outcome.uri, labels: outcome.negated.join(',') });
 	}
 	return outcome;
 }
@@ -180,7 +185,7 @@ function follow(source: Jetstream) {
 			if (student && commit.collection === POST && commit.operation === 'create') {
 				// Its opinion first, so a post is never judged by what it has just taught.
 				if (outcome?.ambiguous && student.opinion(outcome.ambiguous))
-					console.log(`learner would label ${uri}`);
+					log.info('learner would label', { uri });
 				if (did !== config.did) student.learn(postText(commit.record));
 			}
 			if (profile) await checked.add(did);
@@ -188,9 +193,11 @@ function follow(source: Jetstream) {
 			processed = event.time_us;
 		});
 	});
-	source.on('open', () => console.log('Connected to Jetstream'));
-	source.on('close', () => console.warn('Jetstream connection closed'));
-	source.on('error', (error) => console.error('Jetstream error:', describeStreamError(error)));
+	source.on('open', () => log.info('jetstream connected'));
+	source.on('close', () => log.warn('jetstream connection closed'));
+	source.on('error', (error) =>
+		log.error('jetstream error', { error: describeStreamError(error) })
+	);
 }
 
 const save = () => {
@@ -210,13 +217,14 @@ function schedule() {
 	if (next === paused) return;
 	paused = next;
 	if (paused) {
-		console.log(`Paused: ${reason}`);
+		log.info('paused', { reason });
 		disconnect();
 		judge?.hold();
 		// Saved once the events already read are handled.
 		void queue.then(save);
 	} else {
-		console.log(reason ? `Catching up despite: ${reason}` : 'Resumed');
+		if (reason) log.info('catching up despite pause advice', { reason });
+		else log.info('resumed');
 		connect();
 		judge?.resume();
 	}

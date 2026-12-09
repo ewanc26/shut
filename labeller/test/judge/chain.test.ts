@@ -69,7 +69,7 @@ describe('chain', () => {
 		assert.equal(await ask('x'), 'two');
 		assert.equal(await ask('x'), 'two');
 		assert.equal(first.state.asked, 2);
-		assert.deepEqual([...new Set(lines)], ['judge: first failed: TypeError']);
+		assert.deepEqual([...new Set(lines)], ['first failed: TypeError']);
 	});
 
 	it('waits for the earliest rate limit when every service has one', async () => {
