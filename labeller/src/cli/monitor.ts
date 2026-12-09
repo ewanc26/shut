@@ -1,6 +1,7 @@
 // Advises the labeller and backfill when to pause: pnpm monitor [--once] [--file <path>]
-// Run it on the host, not in a container. With --once it takes one measurement and exits,
-// for a scheduler such as launchd, cron or a systemd timer to repeat every 30 seconds.
+// Run it on the host, not in a container. It measures every 30 seconds while the load is
+// changing or paused, and every 2 minutes once it has been calm, so an idle Mac is not
+// woken needlessly. With --once it takes one measurement and exits, for a scheduler to repeat.
 import { mkdirSync, readFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { setTimeout as wait } from 'node:timers/promises';
@@ -9,7 +10,10 @@ import { writeAdvice, writeJson } from '../schedule/advice.js';
 import { measure } from '../schedule/metrics.js';
 import { decide, DEFAULT_LIMITS, type State } from '../schedule/policy.js';
 
-const EVERY_MS = 30_000;
+/** Measured often while the load is changing or the work is paused. */
+const ACTIVE_MS = 30_000;
+/** Measured rarely once the load has been calm, to avoid needless wake-ups. */
+const CALM_MS = 120_000;
 
 const { values } = parseArgs({
 	args: process.argv.slice(2).filter((argument) => argument !== '--'),
@@ -58,5 +62,6 @@ for (;;) {
 	if (state.pause !== was)
 		console.log(`${new Date().toISOString()} ${state.pause ? 'pause' : 'run'}: ${state.reason}`);
 	if (values.once) break;
-	await wait(EVERY_MS);
+	const calm = !state.pause && state.reason === 'calm';
+	await wait(calm ? CALM_MS : ACTIVE_MS);
 }
