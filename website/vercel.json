@@ -1,4 +1,11 @@
 {
+  "git": {
+    "deploymentEnabled": {
+      "*": false,
+      "**": false,
+      "main": true
+    }
+  },
 	"$schema": "https://openapi.vercel.sh/vercel.json",
 	"installCommand": "cd .. && pnpm install --frozen-lockfile --filter shut-website...",
 	"buildCommand": "pnpm build",
