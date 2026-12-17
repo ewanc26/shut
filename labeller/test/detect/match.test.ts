@@ -172,6 +172,9 @@ const ignored = [
 	'my theory about bone density',
 	'beta build for bux holders',
 	'a fuel station near the suicide prevention office',
+	// Issue 39: everyday words that were labelled in a medical thread.
+	'the toilet is blocked',
+	'the doctor said it is over',
 	'the engine runs on fuel',
 	'monkey bars and tree branches',
 	'internet provider in beta',
@@ -309,7 +312,6 @@ describe('detect', () => {
 		for (const text of [
 			'Chad from accounting is on leave',
 			'chadpreet is my cousin',
-			'the toilet is blocked',
 			'cuckolded',
 			'loli',
 			'its over there',
