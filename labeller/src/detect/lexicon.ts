@@ -164,11 +164,12 @@ export const TEMPLATE: readonly Rule[] = [
 	{
 		id: 'insults',
 		pattern:
-			'(?:e-?)?whores?|meat[ -]?holes?|toilets?|dicklets?|doof(?:i|y|us|uses)|' +
+			'(?:e-?)?whores?|meat[ -]?holes?|dicklets?|doof(?:i|y|us|uses)|' +
 			'cuck(?:s|ed|ery|ing|old(?:s|ed|ing|ry)?|it|ita|ited)?'
 	},
 	{ id: 'sexual', pattern: 'loli(?:s|con|cons)?|creep[ -]?shots?|sex[ -]?dolls?' },
-	{ id: 'phrases', pattern: "hit(?:s|ting)? the wall|used goods|it'?s over|it is over" },
+	// Not "it is over": an ordinary sentence, as in a diagnosis thread (issue 39).
+	{ id: 'phrases', pattern: "hit(?:s|ting)? the wall|used goods|it'?s over" },
 	{
 		id: 'slang',
 		pattern:
