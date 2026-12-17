@@ -125,7 +125,8 @@ export const WEAK: Readonly<Record<string, string>> = {
 		'white-?pill(?:s|ed|er|ers|ing)?',
 	cope: 'cop(?:e|es|ing harder)|giga[ -]?cop(?:e|es|ed|ing)',
 	rot: 'ldar|lay(?:ing)? down and rot',
-	rank: 'sub[ -]?[58]|psl (?:scale|rating)|[1-9]/10 (?:male|female)|mog(?:s)?|looks[ -]?match(?:ed)?',
+	// A bare "mog" is too short to count alone: it is also a cat's name and gibberish (issue 44).
+	rank: 'sub[ -]?[58]|psl (?:scale|rating)|[1-9]/10 (?:male|female)|mogs? (?:me|him|her|them|you|us|everyone|everybody)|looks[ -]?match(?:ed)?',
 	face: 'canthal tilt|hunter eyes|mewing',
 	market: 'sexual market ?(?:value|place)|smv|hypergam(?:y|ous)',
 	hierarchy: '(?:alpha|beta|sigma|omega|gamma) males?|soy[ -]?bo(?:y|i)s?|normies?|normalfags?',

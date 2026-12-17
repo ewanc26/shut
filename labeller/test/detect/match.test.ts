@@ -142,6 +142,9 @@ const ignored = [
 	"I can't cope with this weather",
 	'alpha and beta releases ship this week',
 	'Mog the forgetful cat',
+	// Issue 44: a bare "mog" in gibberish is not enough on its own.
+	'mog zorp blatt quix',
+	'mog',
 	'sunday roasties and gravy',
 	'my cat is mewing at the door',
 	'going to the ER tonight',
@@ -229,6 +232,7 @@ describe('detect', () => {
 	it('gives the influenced label, and only that, for one ambiguous group', () => {
 		for (const text of [
 			'pure cope',
+			'he mogs me every day',
 			'took the red pill in The Matrix',
 			'giga chad',
 			'gigastacy',
