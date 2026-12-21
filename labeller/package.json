@@ -27,12 +27,12 @@
 	"dependencies": {
 		"@atcute/cbor": "2.3.8",
 		"@atproto/crypto": "^0.5.9",
-		"@atproto/lex": "0.8.1",
+		"@atproto/lex": "0.8.3",
 		"@bsky/jetstream": "1.0.0",
-		"@opencode/sdk": "2.4.5",
+		"@opencode/sdk": "2.5.1",
 		"@skyware/jetstream": "^0.2.5",
 		"@skyware/labeler": "^0.2.0",
-		"tsx": "^4.23.15"
+		"tsx": "^4.23.16"
 	},
 	"devDependencies": {
 		"@types/node": "^26.6.11",
