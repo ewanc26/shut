@@ -208,7 +208,9 @@ pnpm build                        # static output in website/build
 pnpm --filter shut-website og     # redraw the social card (needs Chrome)
 ```
 
-To deploy on Vercel, set the project's root directory to `website`; `website/vercel.json` holds the commands. Enable access to files outside the root directory, because the site imports the labeller.
+The site is served by a Cloudflare Worker with static assets (`website/wrangler.jsonc`). CI deploys
+`main` once the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repository secrets are set. To
+deploy by hand, run `pnpm build`, then `pnpm --filter shut-website run deploy` after `wrangler login`.
 
 ## Development
 

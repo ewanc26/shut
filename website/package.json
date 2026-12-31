@@ -7,6 +7,7 @@
 	"scripts": {
 		"dev": "vite dev",
 		"build": "vite build",
+		"deploy": "wrangler deploy",
 		"preview": "vite preview",
 		"prepare": "svelte-kit sync || echo ''",
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
@@ -29,7 +30,8 @@
 		"tailwindcss": "^4.3.5",
 		"typescript": "^6.0.3",
 		"vite": "^8.4.5",
-		"vitest": "^5.1.2"
+		"vitest": "^5.1.2",
+		"wrangler": "^4.177.0"
 	},
 	"imports": {
 		"#lib/*": "./src/lib/*"

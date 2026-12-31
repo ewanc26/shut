@@ -11,7 +11,7 @@ public instance is `@shut.croft.click`, served from `https://shut-labeller.croft
 
 - Language: TypeScript; Svelte 5 and SvelteKit 3 for the website
 - Tooling: pnpm workspace, Node.js 22.17 or newer
-- Website: `https://shut.croft.click`, deployed to Vercel with `website/` as the root directory
+- Website: `https://shut.croft.click`, served by the `shut-website` Cloudflare Worker (`website/wrangler.jsonc`)
 - Default branch: main
 
 ## Read first
@@ -62,8 +62,12 @@ the Dockerfile, dependencies or layout.
 
 ## Releases and deployment
 
-A release is a version bump on `main`, then a `v*` tag. Deployment is automatic; agents do not
-deploy by hand.
+The website deploys from CI: the `deploy-website` job runs `wrangler deploy` on `main` once the
+other jobs pass, and skips with a warning while the `CLOUDFLARE_API_TOKEN` and
+`CLOUDFLARE_ACCOUNT_ID` secrets are unset.
+
+The labeller is released separately. A release is a version bump on `main`, then a `v*` tag. Its
+deployment is automatic; agents do not deploy by hand.
 
 - Bump `"version"` to the same value in the root, `labeller/` and `website/` `package.json` files.
   Release commits are titled `chore: release X.Y.Z`.

@@ -7,6 +7,9 @@ allowBuilds:
   esbuild: true
   # Ships prebuilt binaries, so its from-source build script is not needed.
   '@parcel/watcher': false
+  # Wrangler's runtime and image library ship prebuilt binaries too.
+  workerd: false
+  sharp: false
 
 # @skyware/labeler 0.2.0 pins Fastify 4, which has known vulnerabilities.
 
