@@ -35,6 +35,9 @@ data/
 # Vercel
 .vercel
 
+# Wrangler
+.wrangler/
+
 # Editor
 .vscode/
 *.swp
