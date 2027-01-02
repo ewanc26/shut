@@ -62,9 +62,10 @@ the Dockerfile, dependencies or layout.
 
 ## Releases and deployment
 
-The website deploys from CI: the `deploy-website` job runs `wrangler deploy` on `main` once the
-other jobs pass, and skips with a warning while the `CLOUDFLARE_API_TOKEN` and
-`CLOUDFLARE_ACCOUNT_ID` secrets are unset.
+The website deploys with Cloudflare Workers Builds from `main`: build
+`pnpm --filter shut-website build`, deploy `pnpm --filter shut-website exec wrangler deploy`.
+The old CI `deploy-website` job is redundant and skips while its secrets are unset; removing it
+needs a push with workflow permission.
 
 The labeller is released separately. A release is a version bump on `main`, then a `v*` tag. Its
 deployment is automatic; agents do not deploy by hand.
