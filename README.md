@@ -208,9 +208,10 @@ pnpm build                        # static output in website/build
 pnpm --filter shut-website og     # redraw the social card (needs Chrome)
 ```
 
-The site is served by a Cloudflare Worker with static assets (`website/wrangler.jsonc`). CI deploys
-`main` once the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repository secrets are set. To
-deploy by hand, run `pnpm build`, then `pnpm --filter shut-website run deploy` after `wrangler login`.
+The site is served by a Cloudflare Worker with static assets (`website/wrangler.jsonc`), and
+Cloudflare Workers Builds deploys it automatically from `main` (`pnpm --filter shut-website build`,
+then `pnpm --filter shut-website exec wrangler deploy`). No repository secrets or `wrangler login`
+are involved, and the labeller's own credentials are not needed to serve the site.
 
 ## Development
 
